@@ -1,8 +1,8 @@
 {
-  "session_count": 8,
+  "session_count": 9,
   "start_date": "2026-11-25",
-  "current_phase": 2,
-  "phase_rotation_index": 8,
+  "current_phase": 10,
+  "phase_rotation_index": 9,
   "sent_ids": [
     "pct_005",
     "pct_001",
@@ -83,7 +83,17 @@
     "mix_002",
     "int_003",
     "int_002",
-    "ns_010"
+    "ns_010",
+    "lr_004",
+    "lr_009",
+    "lr_008",
+    "lr_005",
+    "lr_001",
+    "lr_002",
+    "lr_006",
+    "di_003",
+    "int_008",
+    "prob_004"
   ],
   "session_themes": [
     "Percentages",
@@ -93,7 +103,8 @@
     "Permutations & Combinations",
     "Profit Loss Discounts",
     "Probability",
-    "Averages"
+    "Averages",
+    "Logical Reasoning"
   ],
   "topic_history": {
     "Percentages": 1,
@@ -103,7 +114,8 @@
     "Permutations & Combinations": 1,
     "Profit Loss Discounts": 1,
     "Probability": 1,
-    "Averages": 1
+    "Averages": 1,
+    "Logical Reasoning": 1
   },
   "topic_stats": {},
   "weak_topics": [],
