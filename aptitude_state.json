@@ -1,8 +1,8 @@
 {
-  "session_count": 11,
+  "session_count": 12,
   "start_date": "2026-11-25",
-  "current_phase": 6,
-  "phase_rotation_index": 11,
+  "current_phase": 12,
+  "phase_rotation_index": 12,
   "sent_ids": [
     "pct_005",
     "pct_001",
@@ -113,7 +113,17 @@
     "mix_005",
     "sr_002",
     "tsd_004",
-    "pipe_003"
+    "pipe_003",
+    "va_004",
+    "va_007",
+    "va_005",
+    "va_008",
+    "va_001",
+    "va_002",
+    "va_006",
+    "pnc_004",
+    "pipe_002",
+    "pipe_010"
   ],
   "session_themes": [
     "Percentages",
@@ -126,7 +136,8 @@
     "Averages",
     "Logical Reasoning",
     "Data Interpretation",
-    "Simple & Compound Interest"
+    "Simple & Compound Interest",
+    "Verbal Ability"
   ],
   "topic_history": {
     "Percentages": 1,
@@ -139,7 +150,8 @@
     "Averages": 1,
     "Logical Reasoning": 1,
     "Data Interpretation": 1,
-    "Simple & Compound Interest": 1
+    "Simple & Compound Interest": 1,
+    "Verbal Ability": 1
   },
   "topic_stats": {},
   "weak_topics": [],
