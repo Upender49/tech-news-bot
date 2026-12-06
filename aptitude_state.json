@@ -1,8 +1,8 @@
 {
-  "session_count": 24,
+  "session_count": 25,
   "start_date": "2026-11-25",
-  "current_phase": 6,
-  "phase_rotation_index": 24,
+  "current_phase": 12,
+  "phase_rotation_index": 25,
   "sent_ids": [
     "pipe_006",
     "tsd_008",
@@ -111,7 +111,17 @@
     "int_008",
     "va_008",
     "sr_007",
-    "tw_003"
+    "tw_003",
+    "va_001",
+    "va_003",
+    "va_005",
+    "va_002",
+    "tw_005",
+    "pct_002",
+    "pct_001",
+    "pld_004",
+    "tw_002",
+    "tsd_010"
   ],
   "session_themes": [
     "Percentages",
@@ -137,7 +147,8 @@
     "Mixtures & Alligation",
     "Logical Reasoning",
     "Mixed Aptitude",
-    "Simple & Compound Interest"
+    "Simple & Compound Interest",
+    "Verbal Ability"
   ],
   "topic_history": {
     "Percentages": 1,
@@ -151,7 +162,7 @@
     "Logical Reasoning": 2,
     "Data Interpretation": 1,
     "Simple & Compound Interest": 2,
-    "Verbal Ability": 1,
+    "Verbal Ability": 2,
     "Spatial Reasoning": 1,
     "Ratios & Proportions": 1,
     "Pipes & Cisterns": 1,
