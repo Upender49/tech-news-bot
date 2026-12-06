@@ -1,8 +1,8 @@
 {
-  "session_count": 22,
+  "session_count": 23,
   "start_date": "2026-11-25",
-  "current_phase": 10,
-  "phase_rotation_index": 22,
+  "current_phase": 11,
+  "phase_rotation_index": 23,
   "sent_ids": [
     "pipe_006",
     "tsd_008",
@@ -91,7 +91,17 @@
     "va_006",
     "pld_006",
     "tsd_007",
-    "ns_006"
+    "ns_006",
+    "di_001",
+    "di_008",
+    "di_006",
+    "di_005",
+    "di_007",
+    "di_004",
+    "di_003",
+    "pct_004",
+    "rat_001",
+    "va_004"
   ],
   "session_themes": [
     "Percentages",
@@ -115,7 +125,8 @@
     "Profit Loss Discounts",
     "Probability",
     "Mixtures & Alligation",
-    "Logical Reasoning"
+    "Logical Reasoning",
+    "Mixed Aptitude"
   ],
   "topic_history": {
     "Percentages": 1,
@@ -133,7 +144,8 @@
     "Spatial Reasoning": 1,
     "Ratios & Proportions": 1,
     "Pipes & Cisterns": 1,
-    "Mixtures & Alligation": 1
+    "Mixtures & Alligation": 1,
+    "Mixed Aptitude": 1
   },
   "topic_stats": {},
   "weak_topics": [],
