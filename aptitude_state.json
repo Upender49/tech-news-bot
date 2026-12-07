@@ -1,8 +1,8 @@
 {
-  "session_count": 26,
+  "session_count": 27,
   "start_date": "2026-11-25",
-  "current_phase": 13,
-  "phase_rotation_index": 26,
+  "current_phase": 1,
+  "phase_rotation_index": 27,
   "sent_ids": [
     "pipe_006",
     "tsd_008",
@@ -131,7 +131,17 @@
     "rat_002",
     "int_007",
     "tw_007",
-    "prob_004"
+    "prob_004",
+    "pct_005",
+    "rat_004",
+    "rat_003",
+    "rat_005",
+    "tw_004",
+    "tw_010",
+    "pnc_002",
+    "avg_001",
+    "prob_007",
+    "ns_001"
   ],
   "session_themes": [
     "Percentages",
@@ -159,10 +169,11 @@
     "Mixed Aptitude",
     "Simple & Compound Interest",
     "Verbal Ability",
-    "Spatial Reasoning"
+    "Spatial Reasoning",
+    "Percentages"
   ],
   "topic_history": {
-    "Percentages": 1,
+    "Percentages": 2,
     "Number System": 2,
     "Time & Work": 1,
     "Time Speed Distance": 2,
