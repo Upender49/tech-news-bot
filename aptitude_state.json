@@ -1,8 +1,8 @@
 {
-  "session_count": 29,
+  "session_count": 30,
   "start_date": "2026-11-25",
-  "current_phase": 4,
-  "phase_rotation_index": 29,
+  "current_phase": 5,
+  "phase_rotation_index": 30,
   "sent_ids": [
     "tw_004",
     "tw_010",
@@ -29,7 +29,17 @@
     "tw_006",
     "ma_001",
     "ma_005",
-    "pnc_006"
+    "pnc_006",
+    "tsd_006",
+    "tsd_007",
+    "tsd_010",
+    "tsd_004",
+    "tsd_003",
+    "tsd_008",
+    "tsd_002",
+    "ma_008",
+    "ma_007",
+    "di_001"
   ],
   "session_themes": [
     "Percentages",
@@ -60,13 +70,14 @@
     "Spatial Reasoning",
     "Percentages",
     "Number System",
-    "Time & Work"
+    "Time & Work",
+    "Time Speed Distance"
   ],
   "topic_history": {
     "Percentages": 2,
     "Number System": 3,
     "Time & Work": 2,
-    "Time Speed Distance": 2,
+    "Time Speed Distance": 3,
     "Permutations & Combinations": 2,
     "Profit Loss Discounts": 2,
     "Probability": 2,
