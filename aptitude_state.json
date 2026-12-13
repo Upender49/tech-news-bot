@@ -1,8 +1,8 @@
 {
-  "session_count": 36,
+  "session_count": 37,
   "start_date": "2026-11-25",
-  "current_phase": 11,
-  "phase_rotation_index": 36,
+  "current_phase": 6,
+  "phase_rotation_index": 37,
   "sent_ids": [
     "tw_004",
     "tw_010",
@@ -99,7 +99,17 @@
     "di_002",
     "sr_003",
     "va_004",
-    "int_005"
+    "int_005",
+    "int_008",
+    "int_002",
+    "int_010",
+    "int_004",
+    "int_007",
+    "int_003",
+    "sr_004",
+    "pipe_002",
+    "sr_002",
+    "prob_009"
   ],
   "session_themes": [
     "Percentages",
@@ -137,7 +147,8 @@
     "Probability",
     "Averages",
     "Logical Reasoning",
-    "Data Interpretation"
+    "Data Interpretation",
+    "Simple & Compound Interest"
   ],
   "topic_history": {
     "Percentages": 2,
@@ -150,7 +161,7 @@
     "Averages": 2,
     "Logical Reasoning": 3,
     "Data Interpretation": 2,
-    "Simple & Compound Interest": 2,
+    "Simple & Compound Interest": 3,
     "Verbal Ability": 2,
     "Spatial Reasoning": 2,
     "Ratios & Proportions": 1,
