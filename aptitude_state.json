@@ -1,8 +1,8 @@
 {
-  "session_count": 41,
+  "session_count": 42,
   "start_date": "2026-11-25",
-  "current_phase": 7,
-  "phase_rotation_index": 41,
+  "current_phase": 4,
+  "phase_rotation_index": 42,
   "sent_ids": [
     "lr_006",
     "pipe_008",
@@ -17,7 +17,17 @@
     "ns_008",
     "ma_006",
     "ma_005",
-    "mix_005"
+    "mix_005",
+    "pipe_010",
+    "pipe_003",
+    "pipe_009",
+    "pipe_006",
+    "pipe_001",
+    "pipe_007",
+    "pipe_005",
+    "ma_002",
+    "ma_008",
+    "pct_004"
   ],
   "session_themes": [
     "Percentages",
@@ -60,7 +70,8 @@
     "Verbal Ability",
     "Spatial Reasoning",
     "Ratios & Proportions",
-    "Number System"
+    "Number System",
+    "Pipes & Cisterns"
   ],
   "topic_history": {
     "Percentages": 2,
@@ -77,7 +88,7 @@
     "Verbal Ability": 3,
     "Spatial Reasoning": 3,
     "Ratios & Proportions": 2,
-    "Pipes & Cisterns": 1,
+    "Pipes & Cisterns": 2,
     "Mixtures & Alligation": 1,
     "Mixed Aptitude": 1
   },
