@@ -1,8 +1,8 @@
 {
-  "session_count": 42,
+  "session_count": 43,
   "start_date": "2026-11-25",
-  "current_phase": 4,
-  "phase_rotation_index": 42,
+  "current_phase": 5,
+  "phase_rotation_index": 43,
   "sent_ids": [
     "lr_006",
     "pipe_008",
@@ -27,7 +27,17 @@
     "pipe_005",
     "ma_002",
     "ma_008",
-    "pct_004"
+    "pct_004",
+    "tsd_010",
+    "tsd_006",
+    "tsd_005",
+    "tsd_003",
+    "tsd_007",
+    "tsd_008",
+    "tsd_004",
+    "ma_007",
+    "ma_003",
+    "int_004"
   ],
   "session_themes": [
     "Percentages",
@@ -71,13 +81,14 @@
     "Spatial Reasoning",
     "Ratios & Proportions",
     "Number System",
-    "Pipes & Cisterns"
+    "Pipes & Cisterns",
+    "Time Speed Distance"
   ],
   "topic_history": {
     "Percentages": 2,
     "Number System": 4,
     "Time & Work": 2,
-    "Time Speed Distance": 3,
+    "Time Speed Distance": 4,
     "Permutations & Combinations": 3,
     "Profit Loss Discounts": 3,
     "Probability": 3,
