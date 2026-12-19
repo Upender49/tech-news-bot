@@ -1,8 +1,8 @@
 {
-  "session_count": 51,
+  "session_count": 52,
   "start_date": "2026-11-25",
-  "current_phase": 12,
-  "phase_rotation_index": 51,
+  "current_phase": 13,
+  "phase_rotation_index": 52,
   "sent_ids": [
     "lr_006",
     "pipe_008",
@@ -117,10 +117,19 @@
     "tsd_009",
     "pld_003",
     "pipe_002",
-    "rat_004"
+    "rat_004",
+    "sr_004",
+    "sr_008",
+    "sr_002",
+    "sr_001",
+    "sr_003",
+    "sr_006",
+    "tw_001",
+    "pnc_007",
+    "ns_007",
+    "tsd_002"
   ],
   "session_themes": [
-    "Number System",
     "Time & Work",
     "Time Speed Distance",
     "Permutations & Combinations",
@@ -169,7 +178,8 @@
     "Logical Reasoning",
     "Mixed Aptitude",
     "Simple & Compound Interest",
-    "Verbal Ability"
+    "Verbal Ability",
+    "Spatial Reasoning"
   ],
   "topic_history": {
     "Percentages": 2,
@@ -184,7 +194,7 @@
     "Data Interpretation": 2,
     "Simple & Compound Interest": 4,
     "Verbal Ability": 4,
-    "Spatial Reasoning": 3,
+    "Spatial Reasoning": 4,
     "Ratios & Proportions": 2,
     "Pipes & Cisterns": 2,
     "Mixtures & Alligation": 2,
