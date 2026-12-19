@@ -1,8 +1,8 @@
 {
-  "session_count": 49,
+  "session_count": 50,
   "start_date": "2026-11-25",
-  "current_phase": 11,
-  "phase_rotation_index": 49,
+  "current_phase": 6,
+  "phase_rotation_index": 50,
   "sent_ids": [
     "lr_006",
     "pipe_008",
@@ -97,7 +97,17 @@
     "di_002",
     "rat_001",
     "int_010",
-    "ns_009"
+    "ns_009",
+    "int_009",
+    "int_006",
+    "int_003",
+    "int_002",
+    "int_007",
+    "int_005",
+    "int_001",
+    "sr_007",
+    "sr_005",
+    "tw_004"
   ],
   "session_themes": [
     "Percentages",
@@ -148,7 +158,8 @@
     "Probability",
     "Mixtures & Alligation",
     "Logical Reasoning",
-    "Mixed Aptitude"
+    "Mixed Aptitude",
+    "Simple & Compound Interest"
   ],
   "topic_history": {
     "Percentages": 2,
@@ -161,7 +172,7 @@
     "Averages": 2,
     "Logical Reasoning": 4,
     "Data Interpretation": 2,
-    "Simple & Compound Interest": 3,
+    "Simple & Compound Interest": 4,
     "Verbal Ability": 3,
     "Spatial Reasoning": 3,
     "Ratios & Proportions": 2,
