@@ -1,8 +1,8 @@
 {
-  "session_count": 54,
+  "session_count": 55,
   "start_date": "2026-11-25",
-  "current_phase": 7,
-  "phase_rotation_index": 54,
+  "current_phase": 4,
+  "phase_rotation_index": 55,
   "sent_ids": [
     "tw_005",
     "di_004",
@@ -15,10 +15,19 @@
     "ns_002",
     "ma_006",
     "ma_002",
-    "pnc_008"
+    "pnc_008",
+    "tw_002",
+    "tw_003",
+    "tw_004",
+    "tw_009",
+    "tw_007",
+    "tw_001",
+    "tw_008",
+    "ma_001",
+    "ma_008",
+    "ma_004"
   ],
   "session_themes": [
-    "Permutations & Combinations",
     "Profit Loss Discounts",
     "Probability",
     "Averages",
@@ -67,12 +76,13 @@
     "Verbal Ability",
     "Spatial Reasoning",
     "Percentages",
-    "Number System"
+    "Number System",
+    "Time & Work"
   ],
   "topic_history": {
     "Percentages": 3,
     "Number System": 5,
-    "Time & Work": 2,
+    "Time & Work": 3,
     "Time Speed Distance": 4,
     "Permutations & Combinations": 4,
     "Profit Loss Discounts": 4,
