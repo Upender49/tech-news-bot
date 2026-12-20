@@ -1,8 +1,8 @@
 {
-  "session_count": 56,
+  "session_count": 57,
   "start_date": "2026-11-25",
-  "current_phase": 5,
-  "phase_rotation_index": 56,
+  "current_phase": 8,
+  "phase_rotation_index": 57,
   "sent_ids": [
     "tw_005",
     "di_004",
@@ -35,10 +35,19 @@
     "tsd_005",
     "ma_005",
     "ma_003",
-    "lr_001"
+    "lr_001",
+    "pnc_010",
+    "pnc_005",
+    "pnc_006",
+    "pnc_001",
+    "pnc_003",
+    "pnc_007",
+    "pnc_004",
+    "ma_007",
+    "mix_003",
+    "va_004"
   ],
   "session_themes": [
-    "Probability",
     "Averages",
     "Logical Reasoning",
     "Data Interpretation",
@@ -87,14 +96,15 @@
     "Percentages",
     "Number System",
     "Time & Work",
-    "Time Speed Distance"
+    "Time Speed Distance",
+    "Permutations & Combinations"
   ],
   "topic_history": {
     "Percentages": 3,
     "Number System": 5,
     "Time & Work": 3,
     "Time Speed Distance": 5,
-    "Permutations & Combinations": 4,
+    "Permutations & Combinations": 5,
     "Profit Loss Discounts": 4,
     "Probability": 4,
     "Averages": 2,
