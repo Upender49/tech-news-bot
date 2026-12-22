@@ -1,8 +1,8 @@
 {
-  "session_count": 62,
+  "session_count": 63,
   "start_date": "2026-11-25",
-  "current_phase": 11,
-  "phase_rotation_index": 62,
+  "current_phase": 6,
+  "phase_rotation_index": 63,
   "sent_ids": [
     "tw_005",
     "di_004",
@@ -95,10 +95,19 @@
     "rat_003",
     "ns_007",
     "pnc_009",
-    "pipe_006"
+    "pipe_006",
+    "int_007",
+    "int_002",
+    "int_001",
+    "int_004",
+    "int_009",
+    "int_006",
+    "int_008",
+    "sr_002",
+    "sr_004",
+    "sr_003"
   ],
   "session_themes": [
-    "Spatial Reasoning",
     "Ratios & Proportions",
     "Number System",
     "Pipes & Cisterns",
@@ -147,7 +156,8 @@
     "Probability",
     "Averages",
     "Logical Reasoning",
-    "Data Interpretation"
+    "Data Interpretation",
+    "Simple & Compound Interest"
   ],
   "topic_history": {
     "Percentages": 3,
@@ -160,7 +170,7 @@
     "Averages": 3,
     "Logical Reasoning": 5,
     "Data Interpretation": 3,
-    "Simple & Compound Interest": 4,
+    "Simple & Compound Interest": 5,
     "Verbal Ability": 4,
     "Spatial Reasoning": 4,
     "Ratios & Proportions": 2,
