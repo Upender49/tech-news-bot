@@ -1,8 +1,8 @@
 {
-  "session_count": 61,
+  "session_count": 62,
   "start_date": "2026-11-25",
-  "current_phase": 10,
-  "phase_rotation_index": 61,
+  "current_phase": 11,
+  "phase_rotation_index": 62,
   "sent_ids": [
     "tw_005",
     "di_004",
@@ -85,10 +85,19 @@
     "lr_009",
     "rat_005",
     "prob_009",
-    "rat_001"
+    "rat_001",
+    "di_005",
+    "di_007",
+    "di_001",
+    "di_002",
+    "int_003",
+    "pld_002",
+    "rat_003",
+    "ns_007",
+    "pnc_009",
+    "pipe_006"
   ],
   "session_themes": [
-    "Verbal Ability",
     "Spatial Reasoning",
     "Ratios & Proportions",
     "Number System",
@@ -137,7 +146,8 @@
     "Profit Loss Discounts",
     "Probability",
     "Averages",
-    "Logical Reasoning"
+    "Logical Reasoning",
+    "Data Interpretation"
   ],
   "topic_history": {
     "Percentages": 3,
@@ -149,7 +159,7 @@
     "Probability": 5,
     "Averages": 3,
     "Logical Reasoning": 5,
-    "Data Interpretation": 2,
+    "Data Interpretation": 3,
     "Simple & Compound Interest": 4,
     "Verbal Ability": 4,
     "Spatial Reasoning": 4,
