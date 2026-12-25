@@ -1,8 +1,8 @@
 {
-  "session_count": 69,
+  "session_count": 70,
   "start_date": "2026-11-25",
-  "current_phase": 5,
-  "phase_rotation_index": 69,
+  "current_phase": 8,
+  "phase_rotation_index": 70,
   "sent_ids": [
     "pipe_008",
     "pipe_007",
@@ -33,10 +33,19 @@
     "tsd_006",
     "ma_005",
     "ma_006",
-    "di_007"
+    "di_007",
+    "pnc_001",
+    "pnc_004",
+    "pnc_010",
+    "pnc_009",
+    "pnc_005",
+    "pnc_006",
+    "pnc_003",
+    "ma_008",
+    "ma_001",
+    "lr_004"
   ],
   "session_themes": [
-    "Probability",
     "Mixtures & Alligation",
     "Logical Reasoning",
     "Mixed Aptitude",
@@ -85,14 +94,15 @@
     "Ratios & Proportions",
     "Number System",
     "Pipes & Cisterns",
-    "Time Speed Distance"
+    "Time Speed Distance",
+    "Permutations & Combinations"
   ],
   "topic_history": {
     "Percentages": 3,
     "Number System": 6,
     "Time & Work": 3,
     "Time Speed Distance": 6,
-    "Permutations & Combinations": 5,
+    "Permutations & Combinations": 6,
     "Profit Loss Discounts": 5,
     "Probability": 5,
     "Averages": 3,
