@@ -1,8 +1,8 @@
 {
-  "session_count": 74,
+  "session_count": 75,
   "start_date": "2026-11-25",
-  "current_phase": 10,
-  "phase_rotation_index": 74,
+  "current_phase": 11,
+  "phase_rotation_index": 75,
   "sent_ids": [
     "pipe_008",
     "pipe_007",
@@ -83,10 +83,19 @@
     "lr_006",
     "ns_002",
     "int_005",
-    "tw_010"
+    "tw_010",
+    "di_002",
+    "di_006",
+    "di_008",
+    "di_001",
+    "di_005",
+    "di_004",
+    "di_003",
+    "rat_001",
+    "va_006",
+    "ns_006"
   ],
   "session_themes": [
-    "Verbal Ability",
     "Spatial Reasoning",
     "Percentages",
     "Number System",
@@ -135,7 +144,8 @@
     "Profit Loss Discounts",
     "Probability",
     "Mixtures & Alligation",
-    "Logical Reasoning"
+    "Logical Reasoning",
+    "Mixed Aptitude"
   ],
   "topic_history": {
     "Percentages": 3,
@@ -154,7 +164,7 @@
     "Ratios & Proportions": 3,
     "Pipes & Cisterns": 3,
     "Mixtures & Alligation": 3,
-    "Mixed Aptitude": 2
+    "Mixed Aptitude": 3
   },
   "topic_stats": {},
   "weak_topics": [],
