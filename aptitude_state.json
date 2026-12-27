@@ -1,8 +1,8 @@
 {
-  "session_count": 78,
+  "session_count": 79,
   "start_date": "2026-11-25",
-  "current_phase": 13,
-  "phase_rotation_index": 78,
+  "current_phase": 1,
+  "phase_rotation_index": 79,
   "sent_ids": [
     "pipe_008",
     "pipe_007",
@@ -123,10 +123,19 @@
     "tw_008",
     "lr_010",
     "tw_003",
-    "pnc_007"
+    "pnc_007",
+    "pct_005",
+    "pct_003",
+    "rat_004",
+    "rat_005",
+    "rat_002",
+    "ns_004",
+    "ns_009",
+    "avg_005",
+    "lr_002",
+    "int_006"
   ],
   "session_themes": [
-    "Time & Work",
     "Time Speed Distance",
     "Permutations & Combinations",
     "Profit Loss Discounts",
@@ -175,10 +184,11 @@
     "Mixed Aptitude",
     "Simple & Compound Interest",
     "Verbal Ability",
-    "Spatial Reasoning"
+    "Spatial Reasoning",
+    "Percentages"
   ],
   "topic_history": {
-    "Percentages": 3,
+    "Percentages": 4,
     "Number System": 6,
     "Time & Work": 3,
     "Time Speed Distance": 6,
