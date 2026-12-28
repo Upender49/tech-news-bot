@@ -161,17 +161,16 @@ def test_4_modes_weak_topics_and_spaced_repetition():
     sim_state["current_day"] = 1
     sim_state["current_phase"] = 1
 
-    seen_in_first_7: set[str] = set()
+    seen_all_ids: set[str] = set()
     for s_num in range(1, 16):
         qs, theme, mode = pick_gate_session_questions(sim_state)
         assert len(qs) == 10
         ga_count = sum(1 for q in qs if q["subject"] == GENERAL_APTITUDE_SUBJECT)
         assert ga_count >= 1, f"Session {s_num} missing General Aptitude!"
 
-        if s_num <= 7:
-            for q in qs:
-                assert q["id"] not in seen_in_first_7, f"Unexpected repeat of {q['id']} in session {s_num}!"
-                seen_in_first_7.add(q["id"])
+        for q in qs:
+            assert q["id"] not in seen_all_ids, f"Unexpected repeat of {q['id']} in session {s_num}!"
+            seen_all_ids.add(q["id"])
 
         save_gate_state(sim_state, qs, theme, state_file=temp_file)
         print(f"  Session {s_num:2d} (Day {sim_state['current_day']}, {mode:15s}): {theme} | GA={ga_count}")
@@ -182,9 +181,71 @@ def test_4_modes_weak_topics_and_spaced_repetition():
     print("[PASS] Test 4: Weekly revision, mock test, weak topics, spaced repetition, and 15-session simulation verified.")
 
 
+def test_5_zero_repetition_100_sessions():
+    print("\n=== TEST 5: 100-Session (1,000-Question) Strict Zero-Repetition Stress Test ===")
+    import copy
+    from gate_engine import load_gate_state
+    from gate_validator import compute_question_hash, validate_question
+
+    # Start from the ACTUAL live gate_state.json history (in memory only — never writes to real file)
+    live_state = copy.deepcopy(load_gate_state())
+    historical_ids = set(live_state.get("sent_ids", []))
+    historical_hashes = set(live_state.get("sent_hashes", []))
+    temp_file = Path(__file__).parent / "gate_state_stress_test.json"
+
+    seen_new_ids: set[str] = set()
+    seen_new_hashes: set[str] = set()
+    subjects_seen: set[str] = set()
+    ga_total = 0
+
+    for s in range(1, 101):
+        qs, theme, mode = pick_gate_session_questions(live_state)
+        assert len(qs) == 10, f"Session {s} returned {len(qs)} questions!"
+
+        for q in qs:
+            errs = validate_question(q)
+            assert not errs, f"Session {s} invalid generated question {q['id']}: {errs}"
+            qid = q["id"]
+            qh = compute_question_hash(q["q"])
+
+            assert qid not in historical_ids, f"Session {s} repeated historical ID {qid}!"
+            assert qh not in historical_hashes, f"Session {s} repeated historical hash for {qid}!"
+            assert qid not in seen_new_ids, f"Session {s} repeated new ID {qid}!"
+            assert qh not in seen_new_hashes, f"Session {s} repeated new question text hash for {qid}!"
+
+            seen_new_ids.add(qid)
+            seen_new_hashes.add(qh)
+            subjects_seen.add(q["subject"])
+            if q["subject"] == GENERAL_APTITUDE_SUBJECT:
+                ga_total += 1
+
+        # Spot-check Telegram formatting stays strictly < 4096 chars
+        if s in (1, 25, 50, 75, 100):
+            msgs, _ = build_gate_quiz_messages(qs, theme, live_state, session_mode=mode)
+            for idx, m in enumerate(msgs, start=1):
+                assert len(m) < 4096, f"Session {s} Part {idx} exceeded 4096 chars ({len(m)})!"
+
+        save_gate_state(live_state, qs, theme, state_file=temp_file)
+
+    if temp_file.exists():
+        temp_file.unlink()
+
+    assert len(seen_new_ids) == 1000, f"Expected 1000 unique IDs, got {len(seen_new_ids)}"
+    assert len(seen_new_hashes) == 1000, f"Expected 1000 unique hashes, got {len(seen_new_hashes)}"
+    assert len(subjects_seen) == 11, f"Expected all 10 CS + GA subjects covered, got {len(subjects_seen)}"
+    assert ga_total >= 100, f"Expected >= 100 GA questions across 100 sessions, got {ga_total}"
+    print(
+        f"  Verified 1,000 consecutive questions across 100 sessions: "
+        f"0 repeats vs history ({len(historical_ids)} IDs), 0 repeats across 1,000 new Qs, "
+        f"{len(subjects_seen)}/11 subjects, GA={ga_total}."
+    )
+    print("[PASS] Test 5: Strict zero-repetition guarantee verified across 1,000 consecutive questions.")
+
+
 if __name__ == "__main__":
     test_1_syllabus_exactness()
     test_2_question_bank_and_duplicates()
     test_3_inline_format_and_learning_resources()
     test_4_modes_weak_topics_and_spaced_repetition()
+    test_5_zero_repetition_100_sessions()
     print("\nALL GATE 2027 VALIDATION TESTS PASSED!")
