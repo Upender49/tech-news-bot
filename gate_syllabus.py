@@ -1,316 +1,446 @@
-"""Official GATE CSE & IT Syllabus Tree and Topic Weights.
+"""Official GATE 2027 CSE & IT Syllabus Tree, Weights, and Structured Tracker.
 
-Source of Truth: GATE Official Syllabus & 2018-2025 Historical Weightage Analysis.
+Authoritative Source: Exact GATE 2027 CSE syllabus (Sections 1-10) + General Aptitude.
+General Aptitude is maintained strictly as a separate subject and never mixed into the 10 CS sections.
+
+Note: Historical weights are estimated from GATE CSE 2018-2025 papers to guide prioritization,
+not guaranteed allocations for GATE 2027.
 """
 
-GATE_SYLLABUS = {
-    "General Aptitude": {
-        "weight": 15.0,
-        "tier": 0,  # Compulsory in every single session
-        "topics": {
-            "Verbal Aptitude": [
-                "Basic English Grammar", "Tenses & Articles", "Subject-Verb Agreement",
-                "Vocabulary & Words in Context", "Idioms & Phrases", "Reading Comprehension",
-                "Narrative Sequencing"
-            ],
-            "Quantitative Aptitude": [
-                "Ratios & Percentages", "Powers, Exponents & Logarithms",
-                "Permutations & Combinations", "Series & Progressions",
-                "Mensuration & Geometry", "Elementary Statistics & Probability",
-                "Data Interpretation (Tables & Graphs)"
-            ],
-            "Analytical Aptitude": [
-                "Logic & Syllogisms", "Deductive & Inductive Reasoning",
-                "Word & Concept Analogies", "Numerical Relations & Reasoning",
-                "Seating Arrangements & Blood Relations"
-            ],
-            "Spatial Aptitude": [
-                "Translation & Rotation of Shapes", "Scaling & Mirroring",
-                "Assembling & Grouping 2D/3D Shapes", "Paper Folding & Paper Cutting",
-                "2D & 3D Pattern Spotting"
-            ]
-        }
-    },
-    "Programming & Data Structures": {
-        "weight": 9.75,
-        "tier": 1,
-        "topics": {
-            "Programming in C": [
-                "Data Types & Operators Precedence", "Control Structures & Loops",
-                "Functions & Parameter Passing", "Pointers & Pointer Arithmetic",
-                "Dynamic Memory Allocation", "Structures, Unions & Enums", "Recursion"
-            ],
-            "Linear Data Structures": [
-                "Arrays & Address Calculation", "Stacks & Applications (Infix/Postfix)",
-                "Queues (Circular, Priority, Deque)", "Linked Lists (Singly, Doubly, Circular)"
-            ],
-            "Non-Linear Data Structures": [
-                "Binary Trees & Traversals", "Binary Search Trees (BST)",
-                "AVL Trees & Tree Balance", "Binary Heaps & Priority Queues",
-                "Graph Representations & Traversals (BFS/DFS)"
-            ]
-        }
-    },
-    "Computer Organization & Architecture": {
-        "weight": 9.4,
-        "tier": 1,
-        "topics": {
-            "Machine Instructions & Addressing": [
-                "Instruction Formats & Opcode Encoding", "Addressing Modes",
-                "RISC vs CISC Architecture"
-            ],
-            "ALU, Data-Path & Control Unit": [
-                "Data-Path Design", "Hardwired vs Microprogrammed Control",
-                "Control Hazards & Branch Handling"
-            ],
-            "Instruction Pipelining": [
-                "Pipeline Stages & Throughput Calculation", "Structural, Data & Control Hazards",
-                "Branch Penalty & Forwarding Speedup"
-            ],
-            "Memory Hierarchy": [
-                "Cache Mapping (Direct, Associative, Set-Associative)",
-                "Cache Write Policies & Hit/Miss Latency", "Multi-Level Cache Calculations",
-                "Main Memory Interleaving & DRAM/SRAM", "Secondary Storage & Disk Scheduling"
-            ],
-            "I/O Interface": [
-                "Programmed I/O vs Interrupt-Driven I/O", "Direct Memory Access (DMA)"
-            ]
-        }
-    },
-    "Operating Systems": {
-        "weight": 8.75,
-        "tier": 1,
-        "topics": {
-            "Processes & Threads": [
-                "Process States & PCB", "Context Switching Overhead",
-                "User-Level vs Kernel-Level Threads", "System Calls (fork, exec, wait, exit)"
-            ],
-            "CPU Scheduling": [
-                "FCFS, SJF, SRTF Scheduling", "Round Robin & Multilevel Queue",
-                "Waiting Time & Turnaround Time Calculations"
-            ],
-            "Concurrency & Synchronization": [
-                "Critical Section Problem & Peterson's Solution",
-                "Counting & Binary Semaphores", "Mutexes & Monitors",
-                "Classic Problems (Producer-Consumer, Readers-Writers)"
-            ],
-            "Deadlocks": [
-                "4 Coffman Conditions", "Resource Allocation Graph (RAG)",
-                "Deadlock Avoidance & Banker's Algorithm", "Deadlock Prevention & Detection"
-            ],
-            "Memory Management & Virtual Memory": [
-                "Contiguous Allocation & Fragmentation", "Paging & Multi-Level Page Tables",
-                "TLB & Effective Memory Access Time", "Segmentation",
-                "Demand Paging & Page Replacement (FIFO, LRU, Optimal, Clock)",
-                "Belady's Anomaly & Thrashing"
-            ],
-            "File Systems & Disk Scheduling": [
-                "File Allocation (Contiguous, Linked, Inode)",
-                "Disk Scheduling (FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK)"
-            ]
-        }
-    },
-    "Discrete Mathematics": {
-        "weight": 8.4,
-        "tier": 1,
-        "topics": {
-            "Mathematical Logic": [
-                "Propositional Logic & Equivalence", "First-Order Predicate Logic & Quantifiers",
-                "Inference Rules & Tautologies"
-            ],
-            "Set Theory & Algebra": [
-                "Sets, Subsets & Power Sets", "Relations & Equivalence Classes",
-                "Functions (Injective, Surjective, Bijective)",
-                "Partial Orders, Hasse Diagrams & Lattices", "Groups, Subgroups & Abelian Groups"
-            ],
-            "Combinatorics": [
-                "Counting Principles & Pigeonhole Principle",
-                "Permutations, Combinations & Binomial Coefficients",
-                "Generating Functions & Recurrence Relations"
-            ],
-            "Graph Theory": [
-                "Degrees & Handshaking Lemma", "Paths, Cycles, Eulerian & Hamiltonian Graphs",
-                "Planar Graphs & Euler's Formula", "Graph Coloring & Chromatic Number",
-                "Trees, Spanning Trees & Tree Properties"
-            ]
-        }
-    },
-    "Computer Networks": {
-        "weight": 8.25,
-        "tier": 2,
-        "topics": {
-            "Layering & Physical Layer": [
-                "OSI & TCP/IP Reference Models", "Transmission, Propagation & Queuing Delays",
-                "Bandwidth-Delay Product & Packet Switching"
-            ],
-            "Data Link Layer": [
-                "Framing & CRC Error Detection", "Stop-and-Wait, Go-Back-N, Selective Repeat",
-                "Flow & Error Control Efficiency", "CSMA/CD & Minimum Frame Size Calculation",
-                "Binary Exponential Backoff & Pure/Slotted ALOHA"
-            ],
-            "Network Layer & IP Addressing": [
-                "IPv4 Addressing & CIDR Subnetting", "Subnet Masking & Usable Hosts",
-                "IPv4 Header Fields & Fragmentation Calculations",
-                "Routing Protocols (Distance Vector, Link State, BGP)",
-                "ARP, DHCP, ICMP, NAT"
-            ],
-            "Transport Layer": [
-                "TCP vs UDP Comparison", "TCP 3-Way Handshake & Connection Teardown",
-                "TCP Congestion Control (Slow Start, AIMD, Fast Retransmit)",
-                "Flow Control & Sliding Window"
-            ],
-            "Application Layer & Security": [
-                "DNS, HTTP, SMTP, FTP Protocols",
-                "RSA Cryptography & Digital Signatures Basics"
-            ]
-        }
-    },
-    "Theory of Computation": {
-        "weight": 8.0,
-        "tier": 2,
-        "topics": {
-            "Regular Languages & Finite Automata": [
-                "DFA & NFA Design", "DFA Minimization & State Equivalence",
-                "Regular Expressions & Arden's Theorem", "Pumping Lemma for Regular Languages",
-                "Closure & Decision Properties of Regular Languages"
-            ],
-            "Context-Free Languages & Pushdown Automata": [
-                "Context-Free Grammars (CFG) & Ambiguity", "Chomsky Normal Form (CNF)",
-                "Pushdown Automata (DPDA vs NPDA)", "Pumping Lemma for CFLs",
-                "Closure & Decision Properties of CFLs"
-            ],
-            "Turing Machines & Undecidability": [
-                "Turing Machines (TM) & Halting Problem",
-                "Recursive (REC) vs Recursively Enumerable (RE)",
-                "Rice's Theorem & Reductions", "Post Correspondence Problem (PCP)"
-            ]
-        }
-    },
-    "Algorithms": {
-        "weight": 8.0,
-        "tier": 2,
-        "topics": {
-            "Asymptotic Analysis & Recurrences": [
-                "Big-O, Omega, Theta Notations", "Master Theorem & Recurrence Relations",
-                "Complexity Comparison of Functions"
-            ],
-            "Searching, Sorting & Hashing": [
-                "Sorting Algorithms (Merge, Quick, Heap, Counting)",
-                "Time & Space Bounds, Stability & In-Place Analysis",
-                "Hash Tables, Open Addressing & Collision Resolution"
-            ],
-            "Divide-and-Conquer & Greedy": [
-                "Divide-and-Conquer Recurrences & Applications",
-                "Activity Selection & Fractional Knapsack", "Huffman Coding & Tree Construction"
-            ],
-            "Dynamic Programming": [
-                "0/1 Knapsack & Subset Sum", "Longest Common Subsequence (LCS)",
-                "Matrix Chain Multiplication (MCM)", "Optimal Binary Search Trees"
-            ],
-            "Graph Algorithms": [
-                "BFS & DFS Applications & Topological Sort",
-                "Minimum Spanning Trees (Prim's & Kruskal's with DSU)",
-                "Single-Source Shortest Paths (Dijkstra, Bellman-Ford)",
-                "All-Pairs Shortest Path (Floyd-Warshall)"
-            ]
-        }
-    },
-    "Databases (DBMS)": {
-        "weight": 7.25,
-        "tier": 2,
-        "topics": {
-            "ER Model & Relational Model": [
-                "ER Diagram to Relational Schema Conversion", "Relational Integrity Constraints",
-                "Relational Algebra Operations & Queries", "Tuple & Domain Relational Calculus"
-            ],
-            "SQL Querying": [
-                "Nested Subqueries & Correlated Queries", "Joins & Aggregate Functions",
-                "GROUP BY & HAVING Clauses"
-            ],
-            "Normalization & Functional Dependencies": [
-                "Attribute Closure & Candidate Keys", "Minimal Cover & Superkeys",
-                "1NF, 2NF, 3NF, BCNF Decomposition", "Lossless Join & Dependency Preservation"
-            ],
-            "Transactions & Concurrency Control": [
-                "ACID Properties & Transaction States",
-                "Conflict Serializability & Precedence Graphs",
-                "View Serializability & Recoverability",
-                "Two-Phase Locking (2PL, Strict, Rigorous)",
-                "Timestamp Ordering Protocol & WAL (Write-Ahead Logging)"
-            ],
-            "File Organization & Indexing": [
-                "Primary, Secondary & Clustering Index",
-                "B-Trees & B+ Trees (Order, Height, Node Calculations)"
-            ]
-        }
-    },
+from typing import Any
+
+# Ordered list of the exact 10 CS syllabus sections
+CS_SECTIONS: list[str] = [
+    "Engineering Mathematics",
+    "Digital Logic",
+    "Computer Organization and Architecture",
+    "Programming and Data Structures",
+    "Algorithms",
+    "Theory of Computation",
+    "Compiler Design",
+    "Operating Systems",
+    "Databases",
+    "Computer Networks",
+]
+
+GENERAL_APTITUDE_SUBJECT = "General Aptitude"
+
+# Authoritative GATE 2027 CSE Syllabus
+# Structure:
+#   subject -> {
+#       "section_number": int (1-10 for CS, 0 for GA),
+#       "historical_weight": float (estimated avg marks out of 100 from past papers),
+#       "historical_frequency": float (1.0 - 10.0 relative frequency score),
+#       "tier": int (0=GA continuous, 1=High-value core, 2=High-yield core, 3=High-ROI scoring),
+#       "prerequisites": list[str],
+#       "topics": { topic_name: [exact_subtopics...] }
+#   }
+GATE_SYLLABUS: dict[str, dict[str, Any]] = {
     "Engineering Mathematics": {
-        "weight": 5.75,
-        "tier": 3,
+        "section_number": 1,
+        "historical_weight": 14.2,
+        "historical_frequency": 9.5,
+        "tier": 1,
+        "prerequisites": [],
         "topics": {
+            "Discrete Mathematics": [
+                "Propositional logic",
+                "First-order logic",
+                "Sets",
+                "Relations",
+                "Functions",
+                "Partial orders",
+                "Lattices",
+                "Monoids",
+                "Groups",
+                "Graph connectivity",
+                "Matching",
+                "Graph colouring",
+                "Counting",
+                "Recurrence relations",
+                "Generating functions",
+            ],
             "Linear Algebra": [
-                "Matrices, Determinants & Rank", "Systems of Linear Equations (Ax = b)",
-                "Eigenvalues & Eigenvectors", "Cayley-Hamilton Theorem & Matrix Powers",
-                "LU Decomposition"
+                "Matrices",
+                "Determinants",
+                "Systems of linear equations",
+                "Eigenvalues",
+                "Eigenvectors",
+                "LU decomposition",
             ],
             "Calculus": [
-                "Limits, Continuity & Differentiability", "Mean Value Theorems (Rolle's, Lagrange's)",
-                "Maxima, Minima & Saddle Points", "Definite & Indefinite Integrals"
+                "Limits",
+                "Continuity",
+                "Differentiability",
+                "Maxima and minima",
+                "Mean value theorem",
+                "Integration",
             ],
-            "Probability & Statistics": [
-                "Conditional Probability & Bayes' Theorem", "Independent & Mutually Exclusive Events",
-                "Random Variables (PMF, PDF, CDF)",
-                "Uniform, Exponential, Poisson, Normal, Binomial Distributions",
-                "Expectation, Variance & Standard Deviation"
-            ]
-        }
-    },
-    "Compiler Design": {
-        "weight": 5.5,
-        "tier": 3,
-        "topics": {
-            "Lexical Analysis": [
-                "Tokens, Lexemes, Patterns & Regular Expressions", "Input Buffering & Lexical Errors"
+            "Probability and Statistics": [
+                "Random variables",
+                "Uniform distribution",
+                "Normal distribution",
+                "Exponential distribution",
+                "Poisson distribution",
+                "Binomial distribution",
+                "Mean",
+                "Median",
+                "Mode",
+                "Standard deviation",
+                "Conditional probability",
+                "Bayes' theorem",
             ],
-            "Syntax Analysis & Parsing": [
-                "FIRST & FOLLOW Set Calculations", "LL(1) Parsing Table & Conflict Detection",
-                "LR(0), SLR(1), LR(1), LALR(1) Item Sets", "Shift-Reduce & Reduce-Reduce Conflicts",
-                "Operator Precedence Parsing"
-            ],
-            "Syntax-Directed Translation (SDT)": [
-                "S-Attributed vs L-Attributed Definitions", "Evaluation Orders & Parse Tree Annotation"
-            ],
-            "Intermediate Code & Optimization": [
-                "Three-Address Code & Control Flow Translation",
-                "Basic Blocks & Control Flow Graphs (CFG)",
-                "Data Flow Analysis (Liveness, Constant Propagation)",
-                "Common Subexpression & Dead Code Elimination"
-            ],
-            "Runtime Environments": [
-                "Activation Records & Stack Allocation", "Parameter Passing Mechanisms"
-            ]
-        }
+        },
     },
     "Digital Logic": {
-        "weight": 5.0,
+        "section_number": 2,
+        "historical_weight": 5.0,
+        "historical_frequency": 6.0,
         "tier": 3,
+        "prerequisites": [],
         "topics": {
-            "Boolean Algebra & Minimization": [
-                "Logic Gates & Boolean Laws", "Canonical SOP & POS Forms",
-                "K-Maps Minimization (Up to 5 variables)", "Prime Implicants & Essential Prime Implicants"
+            "Boolean Algebra and Minimization": [
+                "Boolean algebra",
+                "Boolean minimization",
+                "Algebraic minimization",
+                "Karnaugh maps",
+                "Tabular method",
             ],
-            "Combinational Circuits": [
-                "Half / Full Adders & Lookahead Carry", "Multiplexers (MUX) & Demultiplexers",
-                "Encoders, Decoders & Code Converters"
+            "Digital Circuits": [
+                "Combinational circuit design",
+                "Sequential circuit design",
             ],
-            "Sequential Circuits": [
-                "Latches & Flip-Flops (SR, JK, D, T)", "Flip-Flop Conversions & Timing",
-                "Synchronous & Asynchronous Counters", "Shift Registers & State Diagrams"
+            "Number Representation and Arithmetic": [
+                "Number representation",
+                "Fixed-point representation",
+                "Floating-point representation",
+                "Arithmetic operations",
             ],
-            "Number Representations": [
-                "1's Complement & 2's Complement Arithmetic", "Overflow Detection in Binary Additions",
-                "IEEE 754 Floating-Point Standard (Single & Double Precision)"
-            ]
-        }
-    }
+        },
+    },
+    "Computer Organization and Architecture": {
+        "section_number": 3,
+        "historical_weight": 9.4,
+        "historical_frequency": 9.0,
+        "tier": 1,
+        "prerequisites": ["Digital Logic"],
+        "topics": {
+            "Instructions and Control Unit": [
+                "Instruction sets",
+                "Addressing modes",
+                "Arithmetic and Logic Unit (ALU)",
+                "Hardwired control unit",
+                "Microprogrammed control unit",
+            ],
+            "Memory Organization": [
+                "Memory interfacing",
+                "Memory hierarchy",
+                "Memory performance",
+                "Cache memory mapping",
+            ],
+            "I/O and Pipelining": [
+                "I/O interface",
+                "Interrupts",
+                "DMA",
+                "Instruction pipelining",
+                "Pipeline hazards",
+            ],
+        },
+    },
+    "Programming and Data Structures": {
+        "section_number": 4,
+        "historical_weight": 9.8,
+        "historical_frequency": 9.5,
+        "tier": 1,
+        "prerequisites": [],
+        "topics": {
+            "C Programming": [
+                "Programming in C",
+                "Recursion",
+            ],
+            "Linear Data Structures": [
+                "Arrays",
+                "Stacks",
+                "Queues",
+                "Linked lists",
+            ],
+            "Non-Linear Data Structures": [
+                "Trees",
+                "Binary Search Trees",
+                "Binary heaps",
+                "Graphs",
+            ],
+        },
+    },
+    "Algorithms": {
+        "section_number": 5,
+        "historical_weight": 8.0,
+        "historical_frequency": 8.8,
+        "tier": 1,
+        "prerequisites": ["Programming and Data Structures", "Engineering Mathematics"],
+        "topics": {
+            "Searching, Sorting, and Hashing": [
+                "Searching",
+                "Sorting",
+                "Hashing",
+            ],
+            "Asymptotic Complexity": [
+                "Asymptotic worst-case time complexity",
+                "Asymptotic worst-case space complexity",
+            ],
+            "Algorithm Design Techniques": [
+                "Greedy algorithms",
+                "Dynamic programming",
+                "Divide and conquer",
+            ],
+            "Graph Algorithms": [
+                "Graph traversals",
+                "Minimum spanning trees",
+                "Shortest paths",
+            ],
+        },
+    },
+    "Theory of Computation": {
+        "section_number": 6,
+        "historical_weight": 8.0,
+        "historical_frequency": 8.5,
+        "tier": 2,
+        "prerequisites": ["Engineering Mathematics"],
+        "topics": {
+            "Regular Languages": [
+                "Regular expressions",
+                "Finite automata",
+                "Regular languages",
+                "Pumping lemma",
+            ],
+            "Context-Free Languages": [
+                "Context-free grammars",
+                "Push-down automata",
+                "Context-free languages",
+            ],
+            "Computability and Undecidability": [
+                "Turing machines",
+                "Undecidability",
+            ],
+        },
+    },
+    "Compiler Design": {
+        "section_number": 7,
+        "historical_weight": 5.5,
+        "historical_frequency": 6.5,
+        "tier": 3,
+        "prerequisites": ["Theory of Computation"],
+        "topics": {
+            "Front-End Analysis": [
+                "Lexical analysis",
+                "Parsing",
+                "Syntax-directed translation",
+            ],
+            "Runtime and Intermediate Code": [
+                "Runtime environments",
+                "Intermediate code generation",
+            ],
+            "Code Optimization and Data Flow": [
+                "Local optimisation",
+                "Data flow analysis",
+                "Constant propagation",
+                "Liveness analysis",
+                "Common subexpression elimination",
+            ],
+        },
+    },
+    "Operating Systems": {
+        "section_number": 8,
+        "historical_weight": 8.8,
+        "historical_frequency": 9.0,
+        "tier": 1,
+        "prerequisites": ["Computer Organization and Architecture", "Programming and Data Structures"],
+        "topics": {
+            "Processes and Scheduling": [
+                "System calls",
+                "Processes",
+                "Threads",
+                "Inter-process communication",
+                "CPU scheduling",
+                "I/O scheduling",
+            ],
+            "Synchronization and Deadlocks": [
+                "Concurrency",
+                "Synchronization",
+                "Deadlocks",
+            ],
+            "Memory and Storage": [
+                "Memory management",
+                "Virtual memory",
+                "File systems",
+            ],
+        },
+    },
+    "Databases": {
+        "section_number": 9,
+        "historical_weight": 7.3,
+        "historical_frequency": 8.0,
+        "tier": 2,
+        "prerequisites": ["Engineering Mathematics", "Programming and Data Structures"],
+        "topics": {
+            "Data Modeling and Querying": [
+                "ER model",
+                "Relational model",
+                "Relational algebra",
+                "Tuple calculus",
+                "SQL",
+            ],
+            "Database Design": [
+                "Integrity constraints",
+                "Normal forms",
+            ],
+            "Storage and Indexing": [
+                "File organization",
+                "Indexing",
+                "B-trees",
+                "B+ trees",
+            ],
+            "Transactions": [
+                "Transactions",
+                "Concurrency control",
+            ],
+        },
+    },
+    "Computer Networks": {
+        "section_number": 10,
+        "historical_weight": 8.3,
+        "historical_frequency": 8.5,
+        "tier": 2,
+        "prerequisites": [],
+        "topics": {
+            "Layering and Switching": [
+                "Principles of layering",
+                "Circuit switching",
+                "Packet switching",
+                "Virtual circuit switching",
+                "Network performance metrics",
+            ],
+            "Data Link Layer": [
+                "Error detection",
+                "Medium Access Control",
+                "Ethernet",
+            ],
+            "Network Layer and Routing": [
+                "Distance vector routing",
+                "Link state routing",
+                "IPv4",
+                "IP fragmentation",
+                "CIDR notation",
+                "Network Address Translation",
+            ],
+            "Transport and Application Layers": [
+                "TCP",
+                "TCP flow control",
+                "TCP congestion control",
+                "Socket API",
+                "DNS",
+                "HTTP",
+            ],
+        },
+    },
+    "General Aptitude": {
+        "section_number": 0,  # Separate subject, contributes 15 marks
+        "historical_weight": 15.0,
+        "historical_frequency": 10.0,
+        "tier": 0,
+        "prerequisites": [],
+        "topics": {
+            "Verbal Aptitude": [
+                "English grammar",
+                "Vocabulary",
+                "Reading comprehension",
+                "Sentence completion",
+                "Narrative sequencing",
+            ],
+            "Quantitative Aptitude": [
+                "Ratios",
+                "Percentages",
+                "Powers",
+                "Exponents",
+                "Logarithms",
+                "Permutations",
+                "Combinations",
+                "Series",
+                "Mensuration",
+                "Geometry",
+                "Elementary statistics",
+                "Probability",
+                "Data interpretation",
+            ],
+            "Analytical Aptitude": [
+                "Deduction",
+                "Induction",
+                "Analogy",
+                "Numerical relations",
+                "Logical reasoning",
+            ],
+            "Spatial Aptitude": [
+                "Translation",
+                "Rotation",
+                "Scaling",
+                "Mirroring",
+                "Assembling",
+                "Grouping",
+                "Paper folding",
+                "Paper cutting",
+                "2D patterns",
+                "3D patterns",
+            ],
+        },
+    },
 }
+
+
+def get_all_subtopics(include_ga: bool = True) -> list[dict[str, str]]:
+    """Return a flat list of every official syllabus (subject, topic, subtopic) record."""
+    records: list[dict[str, str]] = []
+    for subject, meta in GATE_SYLLABUS.items():
+        if not include_ga and subject == GENERAL_APTITUDE_SUBJECT:
+            continue
+        for topic, subtopics in meta["topics"].items():
+            for subtopic in subtopics:
+                records.append({
+                    "subject": subject,
+                    "topic": topic,
+                    "subtopic": subtopic,
+                })
+    return records
+
+
+def build_initial_syllabus_db() -> dict[str, dict[str, Any]]:
+    """Initialize structured syllabus database keyed by 'Subject::Topic::Subtopic'."""
+    db: dict[str, dict[str, Any]] = {}
+    for rec in get_all_subtopics(include_ga=True):
+        key = f"{rec['subject']}::{rec['topic']}::{rec['subtopic']}"
+        db[key] = {
+            "subject": rec["subject"],
+            "topic": rec["topic"],
+            "subtopic": rec["subtopic"],
+            "concepts_covered": [],
+            "highest_difficulty": "foundation",
+            "completion_status": "not_started",  # not_started | in_progress | completed
+            "questions_attempted": 0,
+            "correct": 0,
+            "accuracy": None,
+            "revision_status": "none",  # none | scheduled | due | revised
+            "last_practiced_day": None,
+            "next_review_day": None,
+        }
+    return db
+
+
+def is_valid_syllabus_mapping(subject: str, topic: str, subtopic: str | None = None) -> bool:
+    """Verify that (subject, topic, subtopic) exists in the official GATE 2027 syllabus."""
+    if subject not in GATE_SYLLABUS:
+        return False
+    topics = GATE_SYLLABUS[subject]["topics"]
+    if topic not in topics:
+        return False
+    if subtopic is not None and subtopic not in topics[topic]:
+        return False
+    return True
