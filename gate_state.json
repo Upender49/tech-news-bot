@@ -1,5 +1,5 @@
 {
-  "session_count": 221,
+  "session_count": 222,
   "start_date": "2026-09-22",
   "current_day": 28,
   "current_phase": 2,
@@ -41,8 +41,6 @@
     "os_mem_001",
     "os_disk_001",
     "db_norm_001",
-    "ga_quant_002",
-    "ga_quant_001",
     "os_proc_001",
     "dl_float_001",
     "toc_undec_001",
@@ -60,7 +58,16 @@
     "em_calc_001",
     "pyq_gate2019_toc_01",
     "pyq_gate2020_algo_01",
-    "ga_quant_003"
+    "em_prob_002",
+    "em_calc_002",
+    "dm_fol_001",
+    "dm_rel_001",
+    "dm_color_001",
+    "em_la_002",
+    "pyq_gate2018_db_01",
+    "ds_c_rec_001",
+    "ds_queue_001",
+    "gen_ga_verbal_item_60a34f56ac"
   ],
   "session_themes": [
     "Computer Organization & Architecture — Machine Instructions & Addressing",
@@ -113,10 +120,11 @@
     "Programming & Data Structures — Programming in C",
     "Computer Organization & Architecture — Instruction Pipelining",
     "Discrete Mathematics — Graph Theory",
+    "Weekly Revision — Engineering Mathematics & Mixed Core",
     "Weekly Revision — Engineering Mathematics & Mixed Core"
   ],
   "topic_history": {},
-  "ga_rotation_index": 1,
+  "ga_rotation_index": 2,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -175,7 +183,8 @@
       "Linear Algebra",
       "Probability & Statistics",
       "Calculus",
-      "Discrete Mathematics"
+      "Discrete Mathematics",
+      "Probability and Statistics"
     ],
     "Compiler Design": [
       "Syntax Analysis & Parsing",
@@ -230,8 +239,6 @@
     "32124fee8db8c48a",
     "21006270ef10a40e",
     "ddfc9446fbf1eea6",
-    "66550a3fae6af2f5",
-    "2cd95c9ee02f2bf6",
     "8f90ab927b37602d",
     "0a819429472d32b3",
     "9d1195627fd3f36b",
@@ -249,7 +256,16 @@
     "1bc30cdf2d13ee2b",
     "2f56cb9dbc4cd19d",
     "d1539ce8f8579015",
-    "73222782c13ee033"
+    "8429fe796f96de6c",
+    "9bbaa0d5a1196548",
+    "891643f3628b15c3",
+    "94039f60c6f4ae87",
+    "24004950f57ab5f2",
+    "0081de1b7766ad1f",
+    "ab878bd07ee8fdcb",
+    "7fb0c7a5075c5f52",
+    "d04bc15447a8df36",
+    "882668aef0b41f85"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -261,10 +277,20 @@
     "243a5303cdaa66e3",
     "e00b376c9fa87168",
     "f570868a4cd3b2ec",
-    "5fc6d2a51fb97f07"
+    "5fc6d2a51fb97f07",
+    "ea080cf4639c35f7",
+    "3294f78f1ab4c425",
+    "feb7f80cad6ef688",
+    "9773bcad47f48d7b",
+    "fe998bb757577909",
+    "c2b3b726c7d1daef",
+    "0707264085817fc3",
+    "3d52f9fb2f8e7a1d",
+    "0d40a3c0a15fcca2",
+    "a515b29484783f80"
   ],
-  "total_questions_sent": 56,
-  "pyqs_sent": 4,
+  "total_questions_sent": 66,
+  "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
       "subject": "Engineering Mathematics",
@@ -284,15 +310,17 @@
       "subject": "Engineering Mathematics",
       "topic": "Discrete Mathematics",
       "subtopic": "First-order logic",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Quantifier order and validity in First-Order Logic"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Engineering Mathematics::Discrete Mathematics::Sets": {
       "subject": "Engineering Mathematics",
@@ -312,15 +340,17 @@
       "subject": "Engineering Mathematics",
       "topic": "Discrete Mathematics",
       "subtopic": "Relations",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Counting reflexive and symmetric relations on an n-element set"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Engineering Mathematics::Discrete Mathematics::Functions": {
       "subject": "Engineering Mathematics",
@@ -430,15 +460,17 @@
       "subject": "Engineering Mathematics",
       "topic": "Discrete Mathematics",
       "subtopic": "Graph colouring",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Chromatic number of odd cycles and bipartite graphs"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Engineering Mathematics::Discrete Mathematics::Counting": {
       "subject": "Engineering Mathematics",
@@ -516,15 +548,17 @@
       "subject": "Engineering Mathematics",
       "topic": "Linear Algebra",
       "subtopic": "Systems of linear equations",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Rank condition for unique, infinite, and no solutions of Ax = b"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Engineering Mathematics::Linear Algebra::Eigenvalues": {
       "subject": "Engineering Mathematics",
@@ -618,15 +652,17 @@
       "subject": "Engineering Mathematics",
       "topic": "Calculus",
       "subtopic": "Maxima and minima",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Finding local extrema using first and second derivative tests"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Engineering Mathematics::Calculus::Mean value theorem": {
       "subject": "Engineering Mathematics",
@@ -660,15 +696,17 @@
       "subject": "Engineering Mathematics",
       "topic": "Probability and Statistics",
       "subtopic": "Random variables",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Linearity of expectation and variance of independent random variables"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Engineering Mathematics::Probability and Statistics::Uniform distribution": {
       "subject": "Engineering Mathematics",
@@ -1194,15 +1232,17 @@
       "subject": "Programming and Data Structures",
       "topic": "C Programming",
       "subtopic": "Recursion",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Static local variables inside recursive C functions"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Programming and Data Structures::Linear Data Structures::Arrays": {
       "subject": "Programming and Data Structures",
@@ -1236,15 +1276,17 @@
       "subject": "Programming and Data Structures",
       "topic": "Linear Data Structures",
       "subtopic": "Queues",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Implementing a queue using two stacks and amortized complexity"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Programming and Data Structures::Linear Data Structures::Linked lists": {
       "subject": "Programming and Data Structures",
@@ -1996,15 +2038,17 @@
       "subject": "Databases",
       "topic": "Database Design",
       "subtopic": "Normal forms",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Determining the highest normal form of a relation with 2 attributes"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 31
     },
     "Databases::Storage and Indexing::File organization": {
       "subject": "Databases",
@@ -2374,15 +2418,17 @@
       "subject": "General Aptitude",
       "topic": "Verbal Aptitude",
       "subtopic": "English grammar",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "concepts_covered": [
+        "Subject-verb agreement with 'neither...nor'"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 31
     },
     "General Aptitude::Verbal Aptitude::Vocabulary": {
       "subject": "General Aptitude",
@@ -2840,5 +2886,8 @@
     "correct": 0,
     "incorrect": 0,
     "by_subject": {}
-  }
+  },
+  "recent_archetypes": [
+    "ga_verbal_item"
+  ]
 }
