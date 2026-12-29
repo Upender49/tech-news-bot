@@ -1,5 +1,5 @@
 {
-  "session_count": 222,
+  "session_count": 223,
   "start_date": "2026-09-22",
   "current_day": 28,
   "current_phase": 2,
@@ -67,7 +67,17 @@
     "pyq_gate2018_db_01",
     "ds_c_rec_001",
     "ds_queue_001",
-    "gen_ga_verbal_item_60a34f56ac"
+    "gen_ga_verbal_item_60a34f56ac",
+    "gen_em_bayes_test_1839974747",
+    "gen_em_variance_linear_eedb376913",
+    "gen_em_planar_edges_a8f053e4ee",
+    "gen_em_matrix_eigen_poly_da23897bac",
+    "gen_em_relations_count_4d869aec75",
+    "ds_heap_001",
+    "coa_dma_001",
+    "coa_ctrl_001",
+    "coa_mem_001",
+    "gen_ga_analytical_series_4ed025472a"
   ],
   "session_themes": [
     "Computer Organization & Architecture — Machine Instructions & Addressing",
@@ -121,10 +131,11 @@
     "Computer Organization & Architecture — Instruction Pipelining",
     "Discrete Mathematics — Graph Theory",
     "Weekly Revision — Engineering Mathematics & Mixed Core",
+    "Weekly Revision — Engineering Mathematics & Mixed Core",
     "Weekly Revision — Engineering Mathematics & Mixed Core"
   ],
   "topic_history": {},
-  "ga_rotation_index": 2,
+  "ga_rotation_index": 3,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -265,7 +276,17 @@
     "ab878bd07ee8fdcb",
     "7fb0c7a5075c5f52",
     "d04bc15447a8df36",
-    "882668aef0b41f85"
+    "882668aef0b41f85",
+    "cc59b5c69785a3b6",
+    "b6a048aa3a580252",
+    "f20b489fbf9f7418",
+    "e3fa6ccff35dd1b7",
+    "a98314800c19acd0",
+    "7762fd672dcefb30",
+    "4e5015786b906148",
+    "04b14fd4fe7d70ec",
+    "eb3fa860150982c6",
+    "c6cbc9a0e2d736c8"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -287,9 +308,19 @@
     "0707264085817fc3",
     "3d52f9fb2f8e7a1d",
     "0d40a3c0a15fcca2",
-    "a515b29484783f80"
+    "a515b29484783f80",
+    "fa82acfdb0d4ca09",
+    "9c64f83673b80a9d",
+    "bdba507398011689",
+    "7e8e97dee0f0bb70",
+    "8d2b01b9b89536b2",
+    "27056a0e62398d1e",
+    "4b30b844c79f944f",
+    "17cb0c8350008790",
+    "8e279cc69d7bf613",
+    "81bd214914fbdfd2"
   ],
-  "total_questions_sent": 66,
+  "total_questions_sent": 76,
   "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
@@ -341,16 +372,17 @@
       "topic": "Discrete Mathematics",
       "subtopic": "Relations",
       "concepts_covered": [
-        "Counting reflexive and symmetric relations on an n-element set"
+        "Counting reflexive and symmetric relations on an n-element set",
+        "Counting irreflexive and symmetric binary relations on a finite set"
       ],
-      "highest_difficulty": "foundation",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "highest_difficulty": "intermediate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 28,
-      "next_review_day": 29
+      "next_review_day": 31
     },
     "Engineering Mathematics::Discrete Mathematics::Functions": {
       "subject": "Engineering Mathematics",
@@ -430,15 +462,17 @@
       "subject": "Engineering Mathematics",
       "topic": "Discrete Mathematics",
       "subtopic": "Graph connectivity",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "concepts_covered": [
+        "Euler planar graph edge bound with girth >= 3"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 31
     },
     "Engineering Mathematics::Discrete Mathematics::Matching": {
       "subject": "Engineering Mathematics",
@@ -564,15 +598,17 @@
       "subject": "Engineering Mathematics",
       "topic": "Linear Algebra",
       "subtopic": "Eigenvalues",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "concepts_covered": [
+        "Spectral mapping theorem for trace of a matrix polynomial"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 31
     },
     "Engineering Mathematics::Linear Algebra::Eigenvectors": {
       "subject": "Engineering Mathematics",
@@ -697,16 +733,17 @@
       "topic": "Probability and Statistics",
       "subtopic": "Random variables",
       "concepts_covered": [
-        "Linearity of expectation and variance of independent random variables"
+        "Linearity of expectation and variance of independent random variables",
+        "Variance of linear combinations of independent random variables"
       ],
-      "highest_difficulty": "intermediate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "highest_difficulty": "foundation",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 28,
-      "next_review_day": 29
+      "next_review_day": 31
     },
     "Engineering Mathematics::Probability and Statistics::Uniform distribution": {
       "subject": "Engineering Mathematics",
@@ -854,15 +891,17 @@
       "subject": "Engineering Mathematics",
       "topic": "Probability and Statistics",
       "subtopic": "Bayes' theorem",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "concepts_covered": [
+        "Posterior probability under low base-rate prevalence"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 31
     },
     "Digital Logic::Boolean Algebra and Minimization::Boolean algebra": {
       "subject": "Digital Logic",
@@ -1078,15 +1117,17 @@
       "subject": "Computer Organization and Architecture",
       "topic": "Instructions and Control Unit",
       "subtopic": "Microprogrammed control unit",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Control memory bit savings in vertical vs horizontal microprogramming"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Computer Organization and Architecture::Memory Organization::Memory interfacing": {
       "subject": "Computer Organization and Architecture",
@@ -1120,15 +1161,17 @@
       "subject": "Computer Organization and Architecture",
       "topic": "Memory Organization",
       "subtopic": "Memory performance",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Average Memory Access Time (AMAT) with L1 and L2 caches"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Computer Organization and Architecture::Memory Organization::Cache memory mapping": {
       "subject": "Computer Organization and Architecture",
@@ -1176,15 +1219,17 @@
       "subject": "Computer Organization and Architecture",
       "topic": "I/O and Pipelining",
       "subtopic": "DMA",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "CPU stall percentage in cycle-stealing DMA mode"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "Computer Organization and Architecture::I/O and Pipelining::Instruction pipelining": {
       "subject": "Computer Organization and Architecture",
@@ -1334,15 +1379,17 @@
       "subject": "Programming and Data Structures",
       "topic": "Non-Linear Data Structures",
       "subtopic": "Binary heaps",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Build-Heap bottom-up time complexity"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 31
     },
     "Programming and Data Structures::Non-Linear Data Structures::Graphs": {
       "subject": "Programming and Data Structures",
@@ -2688,15 +2735,17 @@
       "subject": "General Aptitude",
       "topic": "Analytical Aptitude",
       "subtopic": "Induction",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Second-order constant-difference number sequence induction"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 28,
+      "next_review_day": 29
     },
     "General Aptitude::Analytical Aptitude::Analogy": {
       "subject": "General Aptitude",
@@ -2888,6 +2937,12 @@
     "by_subject": {}
   },
   "recent_archetypes": [
-    "ga_verbal_item"
+    "ga_verbal_item",
+    "em_bayes_test",
+    "em_variance_linear",
+    "em_planar_edges",
+    "em_matrix_eigen_poly",
+    "em_relations_count",
+    "ga_analytical_series"
   ]
 }
