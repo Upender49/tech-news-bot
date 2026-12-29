@@ -1,7 +1,7 @@
 {
-  "session_count": 223,
+  "session_count": 224,
   "start_date": "2026-09-22",
-  "current_day": 28,
+  "current_day": 29,
   "current_phase": 2,
   "phase_name": "Phase 2: Core High-Weightage Subjects",
   "sent_ids": [
@@ -77,7 +77,17 @@
     "coa_dma_001",
     "coa_ctrl_001",
     "coa_mem_001",
-    "gen_ga_analytical_series_4ed025472a"
+    "gen_ga_analytical_series_4ed025472a",
+    "gen_em_genfunc_coeff_470d194747",
+    "gen_em_calculus_extrema_fd364a12bf",
+    "gen_em_euler_totient_e57c52ed91",
+    "gen_em_recurrence_94de90a69d",
+    "gen_em_bayes_test_f691a2ccc6",
+    "coa_addr_001",
+    "os_mem_002",
+    "os_fs_001",
+    "cn_frag_001",
+    "gen_ga_spatial_cube_b954dbb4f4"
   ],
   "session_themes": [
     "Computer Organization & Architecture — Machine Instructions & Addressing",
@@ -132,10 +142,11 @@
     "Discrete Mathematics — Graph Theory",
     "Weekly Revision — Engineering Mathematics & Mixed Core",
     "Weekly Revision — Engineering Mathematics & Mixed Core",
+    "Weekly Revision — Engineering Mathematics & Mixed Core",
     "Weekly Revision — Engineering Mathematics & Mixed Core"
   ],
   "topic_history": {},
-  "ga_rotation_index": 3,
+  "ga_rotation_index": 4,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -286,7 +297,17 @@
     "4e5015786b906148",
     "04b14fd4fe7d70ec",
     "eb3fa860150982c6",
-    "c6cbc9a0e2d736c8"
+    "c6cbc9a0e2d736c8",
+    "8a8cf76e634def59",
+    "563bb774fc1178ea",
+    "dade4e9555b106e9",
+    "9dfc495ed355f1bf",
+    "fab2afe85e9c1f50",
+    "a3a59d796976623f",
+    "63b67464a0f38560",
+    "5b5e8d258666a3ee",
+    "994d3ce6640499f6",
+    "a821e7b0d0280eec"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -318,9 +339,18 @@
     "4b30b844c79f944f",
     "17cb0c8350008790",
     "8e279cc69d7bf613",
-    "81bd214914fbdfd2"
+    "81bd214914fbdfd2",
+    "ea82bc4c104a6f1c",
+    "095619268e04291f",
+    "cd6173b149e95183",
+    "ea72764dd85f3b8d",
+    "d6bef3d62e1e8514",
+    "c4d9ab48bf07d31a",
+    "35bf36be66f25d81",
+    "0bfd8c326d1ff280",
+    "7676b9c0f087b3bf"
   ],
-  "total_questions_sent": 76,
+  "total_questions_sent": 86,
   "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
@@ -447,16 +477,17 @@
       "topic": "Discrete Mathematics",
       "subtopic": "Groups",
       "concepts_covered": [
-        "Lagrange's theorem and number of generators of a cyclic group"
+        "Lagrange's theorem and number of generators of a cyclic group",
+        "Order of element 11 in additive cyclic group Z_150"
       ],
-      "highest_difficulty": "gate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "highest_difficulty": "foundation",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 29
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "Engineering Mathematics::Discrete Mathematics::Graph connectivity": {
       "subject": "Engineering Mathematics",
@@ -524,31 +555,34 @@
       "subject": "Engineering Mathematics",
       "topic": "Discrete Mathematics",
       "subtopic": "Recurrence relations",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Evaluating linear homogeneous recurrence relations"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Engineering Mathematics::Discrete Mathematics::Generating functions": {
       "subject": "Engineering Mathematics",
       "topic": "Discrete Mathematics",
       "subtopic": "Generating functions",
       "concepts_covered": [
-        "Extracting coefficients from ordinary generating functions"
+        "Extracting coefficients from ordinary generating functions",
+        "Generalized binomial coefficient extraction from (1 - x)^(-5)"
       ],
-      "highest_difficulty": "advanced",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "highest_difficulty": "gate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 29
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "Engineering Mathematics::Linear Algebra::Matrices": {
       "subject": "Engineering Mathematics",
@@ -689,16 +723,17 @@
       "topic": "Calculus",
       "subtopic": "Maxima and minima",
       "concepts_covered": [
-        "Finding local extrema using first and second derivative tests"
+        "Finding local extrema using first and second derivative tests",
+        "Closed-interval extreme value theorem for polynomials"
       ],
       "highest_difficulty": "intermediate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 29
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "Engineering Mathematics::Calculus::Mean value theorem": {
       "subject": "Engineering Mathematics",
@@ -896,12 +931,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 31
+      "last_practiced_day": 29,
+      "next_review_day": 36
     },
     "Digital Logic::Boolean Algebra and Minimization::Boolean algebra": {
       "subject": "Digital Logic",
@@ -1075,15 +1110,17 @@
       "subject": "Computer Organization and Architecture",
       "topic": "Instructions and Control Unit",
       "subtopic": "Addressing modes",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "PC-relative addressing for position-independent relocatable code"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Computer Organization and Architecture::Instructions and Control Unit::Arithmetic and Logic Unit (ALU)": {
       "subject": "Computer Organization and Architecture",
@@ -1973,29 +2010,33 @@
       "subject": "Operating Systems",
       "topic": "Memory and Storage",
       "subtopic": "Virtual memory",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 2,
+      "concepts_covered": [
+        "Effective Memory Access Time (EMAT) with TLB and 2-level paging"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "completed",
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 36
     },
     "Operating Systems::Memory and Storage::File systems": {
       "subject": "Operating Systems",
       "topic": "Memory and Storage",
       "subtopic": "File systems",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Maximum file size calculation in a UNIX inode structure"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Databases::Data Modeling and Querying::ER model": {
       "subject": "Databases",
@@ -2339,15 +2380,17 @@
       "subject": "Computer Networks",
       "topic": "Network Layer and Routing",
       "subtopic": "IP fragmentation",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "IPv4 packet fragmentation payload alignment and fragment offset calculation"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Computer Networks::Network Layer and Routing::CIDR notation": {
       "subject": "Computer Networks",
@@ -2919,15 +2962,17 @@
       "subject": "General Aptitude",
       "topic": "Spatial Aptitude",
       "subtopic": "3D patterns",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Painted cube subdivision spatial counting"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     }
   },
   "performance": {
@@ -2943,6 +2988,12 @@
     "em_planar_edges",
     "em_matrix_eigen_poly",
     "em_relations_count",
-    "ga_analytical_series"
+    "ga_analytical_series",
+    "em_genfunc_coeff",
+    "em_calculus_extrema",
+    "em_euler_totient",
+    "em_recurrence",
+    "em_bayes_test",
+    "ga_spatial_cube"
   ]
 }
