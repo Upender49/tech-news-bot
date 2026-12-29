@@ -1,5 +1,5 @@
 {
-  "session_count": 224,
+  "session_count": 225,
   "start_date": "2026-09-22",
   "current_day": 29,
   "current_phase": 2,
@@ -87,7 +87,17 @@
     "os_mem_002",
     "os_fs_001",
     "cn_frag_001",
-    "gen_ga_spatial_cube_b954dbb4f4"
+    "gen_ga_spatial_cube_b954dbb4f4",
+    "gen_em_matrix_eigen_poly_7ec65bb484",
+    "gen_em_genfunc_coeff_31e322815b",
+    "gen_em_variance_linear_342aaf165e",
+    "gen_em_bayes_test_acd293a47c",
+    "cn_route_001",
+    "cn_http_001",
+    "algo_sp_001",
+    "toc_tm_001",
+    "algo_hash_001",
+    "gen_ga_quant_prob_urn_7e7e085e11"
   ],
   "session_themes": [
     "Computer Organization & Architecture — Machine Instructions & Addressing",
@@ -143,10 +153,11 @@
     "Weekly Revision — Engineering Mathematics & Mixed Core",
     "Weekly Revision — Engineering Mathematics & Mixed Core",
     "Weekly Revision — Engineering Mathematics & Mixed Core",
-    "Weekly Revision — Engineering Mathematics & Mixed Core"
+    "Weekly Revision — Engineering Mathematics & Mixed Core",
+    "Engineering Mathematics — Probability and Statistics"
   ],
   "topic_history": {},
-  "ga_rotation_index": 4,
+  "ga_rotation_index": 1,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -307,7 +318,17 @@
     "63b67464a0f38560",
     "5b5e8d258666a3ee",
     "994d3ce6640499f6",
-    "a821e7b0d0280eec"
+    "a821e7b0d0280eec",
+    "10ea8a34f910726e",
+    "30eb4a4cae5c8f0b",
+    "f801783b962deebc",
+    "03c66b5e1d14b63a",
+    "e9530e100a50168e",
+    "41387d05e79f61d6",
+    "df12b5344dabd3ee",
+    "3a970e1e65070f17",
+    "4f2afae9837d7b18",
+    "11f58171908569ff"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -348,9 +369,15 @@
     "c4d9ab48bf07d31a",
     "35bf36be66f25d81",
     "0bfd8c326d1ff280",
-    "7676b9c0f087b3bf"
+    "7676b9c0f087b3bf",
+    "b1848094e91a46df",
+    "a9e272c25795f3ad",
+    "c94f695491864cf7",
+    "8f13571aff844f77",
+    "7b84b20a9db2bc0e",
+    "39c7a18777ced1f3"
   ],
-  "total_questions_sent": 86,
+  "total_questions_sent": 96,
   "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
@@ -573,16 +600,17 @@
       "subtopic": "Generating functions",
       "concepts_covered": [
         "Extracting coefficients from ordinary generating functions",
-        "Generalized binomial coefficient extraction from (1 - x)^(-5)"
+        "Generalized binomial coefficient extraction from (1 - x)^(-5)",
+        "Generalized binomial coefficient extraction from (1 - 2x)^(-3)"
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 32
+      "next_review_day": 36
     },
     "Engineering Mathematics::Linear Algebra::Matrices": {
       "subject": "Engineering Mathematics",
@@ -637,12 +665,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 31
+      "last_practiced_day": 29,
+      "next_review_day": 36
     },
     "Engineering Mathematics::Linear Algebra::Eigenvectors": {
       "subject": "Engineering Mathematics",
@@ -773,12 +801,12 @@
       ],
       "highest_difficulty": "foundation",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 31
+      "last_practiced_day": 29,
+      "next_review_day": 36
     },
     "Engineering Mathematics::Probability and Statistics::Uniform distribution": {
       "subject": "Engineering Mathematics",
@@ -931,12 +959,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 3,
+      "questions_attempted": 4,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 36
+      "next_review_day": 43
     },
     "Digital Logic::Boolean Algebra and Minimization::Boolean algebra": {
       "subject": "Digital Logic",
@@ -1474,15 +1502,17 @@
       "subject": "Algorithms",
       "topic": "Searching, Sorting, and Hashing",
       "subtopic": "Hashing",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Linear probing collision resolution in hash tables"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Algorithms::Asymptotic Complexity::Asymptotic worst-case time complexity": {
       "subject": "Algorithms",
@@ -1588,15 +1618,17 @@
       "subject": "Algorithms",
       "topic": "Graph Algorithms",
       "subtopic": "Shortest paths",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Dijkstra vs Bellman-Ford with negative edge weights"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Theory of Computation::Regular Languages::Regular expressions": {
       "subject": "Theory of Computation",
@@ -1702,15 +1734,17 @@
       "subject": "Theory of Computation",
       "topic": "Computability and Undecidability",
       "subtopic": "Turing machines",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Relationship between Recursive (REC) and Recursively Enumerable (RE) languages"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Theory of Computation::Computability and Undecidability::Undecidability": {
       "subject": "Theory of Computation",
@@ -2338,15 +2372,17 @@
       "subject": "Computer Networks",
       "topic": "Network Layer and Routing",
       "subtopic": "Distance vector routing",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Distance Vector (Bellman-Ford) vs Link State (Dijkstra) routing properties"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Computer Networks::Network Layer and Routing::Link state routing": {
       "subject": "Computer Networks",
@@ -2494,15 +2530,17 @@
       "subject": "Computer Networks",
       "topic": "Transport and Application Layers",
       "subtopic": "HTTP",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Persistent vs non-persistent HTTP RTT calculation"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "General Aptitude::Verbal Aptitude::English grammar": {
       "subject": "General Aptitude",
@@ -2736,15 +2774,17 @@
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "subtopic": "Probability",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Drawing without replacement (hypergeometric probability)"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "General Aptitude::Quantitative Aptitude::Data interpretation": {
       "subject": "General Aptitude",
@@ -2994,6 +3034,11 @@
     "em_euler_totient",
     "em_recurrence",
     "em_bayes_test",
-    "ga_spatial_cube"
+    "ga_spatial_cube",
+    "em_matrix_eigen_poly",
+    "em_genfunc_coeff",
+    "em_variance_linear",
+    "em_bayes_test",
+    "ga_quant_prob_urn"
   ]
 }
