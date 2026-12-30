@@ -1,5 +1,5 @@
 {
-  "session_count": 225,
+  "session_count": 226,
   "start_date": "2026-09-22",
   "current_day": 29,
   "current_phase": 2,
@@ -97,7 +97,17 @@
     "algo_sp_001",
     "toc_tm_001",
     "algo_hash_001",
-    "gen_ga_quant_prob_urn_7e7e085e11"
+    "gen_ga_quant_prob_urn_7e7e085e11",
+    "gen_coa_expanding_opcode_683f6c8e45",
+    "gen_coa_amat_1e89412c28",
+    "gen_coa_pipeline_ddda1d1e21",
+    "gen_em_relations_count_791db0db85",
+    "gen_em_matrix_eigen_poly_69ecc7bcf6",
+    "toc_pump_001",
+    "algo_sort_001",
+    "db_sql_001",
+    "db_cc_001",
+    "gen_ga_quant_log_689d4947b4"
   ],
   "session_themes": [
     "Computer Organization & Architecture — Machine Instructions & Addressing",
@@ -154,10 +164,11 @@
     "Weekly Revision — Engineering Mathematics & Mixed Core",
     "Weekly Revision — Engineering Mathematics & Mixed Core",
     "Weekly Revision — Engineering Mathematics & Mixed Core",
-    "Engineering Mathematics — Probability and Statistics"
+    "Engineering Mathematics — Probability and Statistics",
+    "Computer Organization and Architecture — Instructions and Control Unit"
   ],
   "topic_history": {},
-  "ga_rotation_index": 1,
+  "ga_rotation_index": 2,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -231,6 +242,9 @@
       "Number Representations",
       "Boolean Algebra & Minimization",
       "Sequential Circuits"
+    ],
+    "Computer Organization and Architecture": [
+      "Instructions and Control Unit"
     ]
   },
   "weak_topics": [],
@@ -328,7 +342,17 @@
     "df12b5344dabd3ee",
     "3a970e1e65070f17",
     "4f2afae9837d7b18",
-    "11f58171908569ff"
+    "11f58171908569ff",
+    "115fee2533d514cf",
+    "6fffb3a1d9ebe0a1",
+    "db4c50eccc96e379",
+    "73d0656f2cec4e78",
+    "c55ec54c970bb0ab",
+    "adb1d8210e46bbfd",
+    "bd9362f56ad97c25",
+    "523f9f1f113d8365",
+    "5300c8b007347714",
+    "e8c3db498f9ef8c4"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -375,9 +399,19 @@
     "c94f695491864cf7",
     "8f13571aff844f77",
     "7b84b20a9db2bc0e",
-    "39c7a18777ced1f3"
+    "39c7a18777ced1f3",
+    "73b0363e850f59b5",
+    "fc9b3c634d3cda55",
+    "df823fa5cfc984f5",
+    "f588b6f8f7249e07",
+    "9b486d518c53cc50",
+    "b6a86a1facdd248a",
+    "d0135209135f0a28",
+    "ef2c31b08be3fc29",
+    "d01d7a7ef9c7a776",
+    "ded9510d503ce600"
   ],
-  "total_questions_sent": 96,
+  "total_questions_sent": 106,
   "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
@@ -430,16 +464,17 @@
       "subtopic": "Relations",
       "concepts_covered": [
         "Counting reflexive and symmetric relations on an n-element set",
-        "Counting irreflexive and symmetric binary relations on a finite set"
+        "Counting irreflexive and symmetric binary relations on a finite set",
+        "Counting reflexive and antisymmetric binary relations on a finite set"
       ],
       "highest_difficulty": "intermediate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 31
+      "last_practiced_day": 29,
+      "next_review_day": 36
     },
     "Engineering Mathematics::Discrete Mathematics::Functions": {
       "subject": "Engineering Mathematics",
@@ -661,16 +696,17 @@
       "topic": "Linear Algebra",
       "subtopic": "Eigenvalues",
       "concepts_covered": [
-        "Spectral mapping theorem for trace of a matrix polynomial"
+        "Spectral mapping theorem for trace of a matrix polynomial",
+        "Spectral mapping theorem for determinant of a matrix polynomial"
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 3,
+      "questions_attempted": 4,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 36
+      "next_review_day": 43
     },
     "Engineering Mathematics::Linear Algebra::Eigenvectors": {
       "subject": "Engineering Mathematics",
@@ -1124,15 +1160,17 @@
       "subject": "Computer Organization and Architecture",
       "topic": "Instructions and Control Unit",
       "subtopic": "Instruction sets",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Expanding opcode encoding capacity for 2-, 1-, and 0-address instructions"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Computer Organization and Architecture::Instructions and Control Unit::Addressing modes": {
       "subject": "Computer Organization and Architecture",
@@ -1227,16 +1265,17 @@
       "topic": "Memory Organization",
       "subtopic": "Memory performance",
       "concepts_covered": [
-        "Average Memory Access Time (AMAT) with L1 and L2 caches"
+        "Average Memory Access Time (AMAT) with L1 and L2 caches",
+        "Two-level hierarchical cache Average Memory Access Time (AMAT)"
       ],
-      "highest_difficulty": "intermediate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "highest_difficulty": "gate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 29
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "Computer Organization and Architecture::Memory Organization::Cache memory mapping": {
       "subject": "Computer Organization and Architecture",
@@ -1300,15 +1339,17 @@
       "subject": "Computer Organization and Architecture",
       "topic": "I/O and Pipelining",
       "subtopic": "Instruction pipelining",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "concepts_covered": [
+        "Pipelined execution time for N instructions with latch overhead"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "Computer Organization and Architecture::I/O and Pipelining::Pipeline hazards": {
       "subject": "Computer Organization and Architecture",
@@ -1488,15 +1529,17 @@
       "subject": "Algorithms",
       "topic": "Searching, Sorting, and Hashing",
       "subtopic": "Sorting",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Stability, in-place behavior, and worst-case bounds of sorting algorithms"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Algorithms::Searching, Sorting, and Hashing::Hashing": {
       "subject": "Algorithms",
@@ -1678,15 +1721,17 @@
       "subject": "Theory of Computation",
       "topic": "Regular Languages",
       "subtopic": "Pumping lemma",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Pumping lemma as a necessary but not sufficient condition for regularity"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Theory of Computation::Context-Free Languages::Context-free grammars": {
       "subject": "Theory of Computation",
@@ -2132,15 +2177,17 @@
       "subject": "Databases",
       "topic": "Data Modeling and Querying",
       "subtopic": "SQL",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "SQL NULL semantics with COUNT(*), COUNT(col), and NOT IN"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Databases::Database Design::Integrity constraints": {
       "subject": "Databases",
@@ -2246,15 +2293,17 @@
       "subject": "Databases",
       "topic": "Transactions",
       "subtopic": "Concurrency control",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Properties of Basic 2PL vs Strict 2PL vs Timestamp Ordering"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Computer Networks::Layering and Switching::Principles of layering": {
       "subject": "Computer Networks",
@@ -2674,15 +2723,17 @@
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "subtopic": "Logarithms",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 2,
+      "concepts_covered": [
+        "Solving logarithmic equations using change-of-base identity"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "completed",
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 36
     },
     "General Aptitude::Quantitative Aptitude::Permutations": {
       "subject": "General Aptitude",
@@ -3039,6 +3090,12 @@
     "em_genfunc_coeff",
     "em_variance_linear",
     "em_bayes_test",
-    "ga_quant_prob_urn"
+    "ga_quant_prob_urn",
+    "coa_expanding_opcode",
+    "coa_amat",
+    "coa_pipeline",
+    "em_relations_count",
+    "em_matrix_eigen_poly",
+    "ga_quant_log"
   ]
 }
