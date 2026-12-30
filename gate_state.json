@@ -1,5 +1,5 @@
 {
-  "session_count": 227,
+  "session_count": 228,
   "start_date": "2026-09-22",
   "current_day": 29,
   "current_phase": 2,
@@ -117,7 +117,17 @@
     "cd_lr_001",
     "cd_live_001",
     "cd_icg_001",
-    "gen_ga_analytical_direction_4e1c2c5b81"
+    "gen_ga_analytical_direction_4e1c2c5b81",
+    "gen_em_planar_edges_304976cfe2",
+    "gen_em_genfunc_coeff_fbc22df4d8",
+    "gen_em_euler_totient_1e0b72f90c",
+    "gen_toc_dfa_states_f1d694a957",
+    "cd_sdt_001",
+    "dl_seq_001",
+    "dl_bool_001",
+    "dl_num_001",
+    "dl_comb_001",
+    "gen_ga_spatial_transform_3d003da8e0"
   ],
   "session_themes": [
     "Computer Organization & Architecture — Machine Instructions & Addressing",
@@ -176,10 +186,11 @@
     "Weekly Revision — Engineering Mathematics & Mixed Core",
     "Engineering Mathematics — Probability and Statistics",
     "Computer Organization and Architecture — Instructions and Control Unit",
-    "Programming and Data Structures — Linear Data Structures"
+    "Programming and Data Structures — Linear Data Structures",
+    "Engineering Mathematics — Discrete Mathematics"
   ],
   "topic_history": {},
-  "ga_rotation_index": 3,
+  "ga_rotation_index": 4,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -376,7 +387,17 @@
     "fdc179a999593f35",
     "6564e2800e733b65",
     "8c32e5555f31974a",
-    "90f6d5c2735527c0"
+    "90f6d5c2735527c0",
+    "5e0f7c6b8e55ffbb",
+    "214b350c652bdb33",
+    "349d60f385e34b21",
+    "d21b4f0e567d53a2",
+    "b06b24392f6d5114",
+    "750b2a50770cc25a",
+    "db3d7dc9dccccd43",
+    "2ba227ab0e8a9a57",
+    "d63a84dc90bb11ec",
+    "804bf30ae9ea5c0a"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -443,9 +464,17 @@
     "33791acfe5135933",
     "4dc4fc2cdc345701",
     "1285837cf5576532",
-    "b83dfa720a239c4d"
+    "b83dfa720a239c4d",
+    "cd61dc14ee062c42",
+    "f3783224e03224cc",
+    "527df0d6b00ae6d0",
+    "d9b2eb7620c6e3e4",
+    "20d731107ec33a39",
+    "2659aedcce571ba4",
+    "cd2ad6d6c7ecc7dc",
+    "85c72159cb24498b"
   ],
-  "total_questions_sent": 116,
+  "total_questions_sent": 126,
   "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
@@ -575,9 +604,27 @@
       "concepts_covered": [
         "Lagrange's theorem and number of generators of a cyclic group",
         "Order of element 11 in additive cyclic group Z_150",
-        "Order of element 70 in additive cyclic group Z_100"
+        "Order of element 70 in additive cyclic group Z_100",
+        "Order of element 75 in additive cyclic group Z_120"
       ],
       "highest_difficulty": "foundation",
+      "completion_status": "completed",
+      "questions_attempted": 4,
+      "correct": 0,
+      "accuracy": null,
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 43
+    },
+    "Engineering Mathematics::Discrete Mathematics::Graph connectivity": {
+      "subject": "Engineering Mathematics",
+      "topic": "Discrete Mathematics",
+      "subtopic": "Graph connectivity",
+      "concepts_covered": [
+        "Euler planar graph edge bound with girth >= 3",
+        "Euler planar graph edge bound with girth >= 5"
+      ],
+      "highest_difficulty": "gate",
       "completion_status": "completed",
       "questions_attempted": 3,
       "correct": 0,
@@ -585,22 +632,6 @@
       "revision_status": "scheduled",
       "last_practiced_day": 29,
       "next_review_day": 36
-    },
-    "Engineering Mathematics::Discrete Mathematics::Graph connectivity": {
-      "subject": "Engineering Mathematics",
-      "topic": "Discrete Mathematics",
-      "subtopic": "Graph connectivity",
-      "concepts_covered": [
-        "Euler planar graph edge bound with girth >= 3"
-      ],
-      "highest_difficulty": "gate",
-      "completion_status": "completed",
-      "questions_attempted": 2,
-      "correct": 0,
-      "accuracy": null,
-      "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 31
     },
     "Engineering Mathematics::Discrete Mathematics::Matching": {
       "subject": "Engineering Mathematics",
@@ -671,16 +702,17 @@
       "concepts_covered": [
         "Extracting coefficients from ordinary generating functions",
         "Generalized binomial coefficient extraction from (1 - x)^(-5)",
-        "Generalized binomial coefficient extraction from (1 - 2x)^(-3)"
+        "Generalized binomial coefficient extraction from (1 - 2x)^(-3)",
+        "Generalized binomial coefficient extraction from (1 - 2x)^(-5)"
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 3,
+      "questions_attempted": 4,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 36
+      "next_review_day": 43
     },
     "Engineering Mathematics::Linear Algebra::Matrices": {
       "subject": "Engineering Mathematics",
@@ -1041,15 +1073,17 @@
       "subject": "Digital Logic",
       "topic": "Boolean Algebra and Minimization",
       "subtopic": "Boolean algebra",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Counting self-dual Boolean functions of n variables"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Digital Logic::Boolean Algebra and Minimization::Boolean minimization": {
       "subject": "Digital Logic",
@@ -1111,29 +1145,33 @@
       "subject": "Digital Logic",
       "topic": "Digital Circuits",
       "subtopic": "Combinational circuit design",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Implementing Boolean functions using a 4:1 Multiplexer"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Digital Logic::Digital Circuits::Sequential circuit design": {
       "subject": "Digital Logic",
       "topic": "Digital Circuits",
       "subtopic": "Sequential circuit design",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Ripple counter propagation delay and maximum clock frequency"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Digital Logic::Number Representation and Arithmetic::Number representation": {
       "subject": "Digital Logic",
@@ -1153,15 +1191,17 @@
       "subject": "Digital Logic",
       "topic": "Number Representation and Arithmetic",
       "subtopic": "Fixed-point representation",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "2's complement signed overflow detection in binary addition"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Digital Logic::Number Representation and Arithmetic::Floating-point representation": {
       "subject": "Digital Logic",
@@ -1746,16 +1786,17 @@
       "topic": "Regular Languages",
       "subtopic": "Regular languages",
       "concepts_covered": [
-        "Minimal DFA states for strings ending with a fixed pattern"
+        "Minimal DFA states for strings ending with a fixed pattern",
+        "Minimal DFA state count for fixed-suffix pattern matching"
       ],
-      "highest_difficulty": "intermediate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "highest_difficulty": "foundation",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 29
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "Theory of Computation::Regular Languages::Pumping lemma": {
       "subject": "Theory of Computation",
@@ -1879,15 +1920,17 @@
       "subject": "Compiler Design",
       "topic": "Front-End Analysis",
       "subtopic": "Syntax-directed translation",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "S-attributed vs L-attributed Syntax-Directed Definitions"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Compiler Design::Runtime and Intermediate Code::Runtime environments": {
       "subject": "Compiler Design",
@@ -2991,15 +3034,17 @@
       "subject": "General Aptitude",
       "topic": "Spatial Aptitude",
       "subtopic": "Rotation",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "2D rigid coordinate rotation and reflection composition"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "General Aptitude::Spatial Aptitude::Scaling": {
       "subject": "General Aptitude",
@@ -3123,11 +3168,6 @@
     "by_subject": {}
   },
   "recent_archetypes": [
-    "ga_analytical_series",
-    "em_genfunc_coeff",
-    "em_calculus_extrema",
-    "em_euler_totient",
-    "em_recurrence",
     "em_bayes_test",
     "ga_spatial_cube",
     "em_matrix_eigen_poly",
@@ -3146,6 +3186,11 @@
     "pds_c_recursion",
     "em_euler_totient",
     "coa_dma",
-    "ga_analytical_direction"
+    "ga_analytical_direction",
+    "em_planar_edges",
+    "em_genfunc_coeff",
+    "em_euler_totient",
+    "toc_dfa_states",
+    "ga_spatial_transform"
   ]
 }
