@@ -1,5 +1,5 @@
 {
-  "session_count": 229,
+  "session_count": 230,
   "start_date": "2026-09-22",
   "current_day": 29,
   "current_phase": 2,
@@ -137,7 +137,17 @@
     "gen_os_page_replacement_3d6b4073ba",
     "gen_algo_master_theorem_6029e19eff",
     "gen_cn_sliding_window_793558801d",
-    "gen_ga_quant_ratios_884fb9b12c"
+    "gen_ga_quant_ratios_884fb9b12c",
+    "gen_pds_catalan_trees_b2628224c0",
+    "gen_pds_heap_6919bf0f62",
+    "gen_pds_2d_array_30822c12dd",
+    "gen_pds_c_recursion_44148e84aa",
+    "gen_em_calculus_extrema_1ddab7fb43",
+    "gen_em_bayes_test_49af66f538",
+    "gen_os_deadlock_min_res_344b980672",
+    "gen_algo_hash_probing_74920514f2",
+    "gen_cn_ipv4_frag_b2353e9eed",
+    "gen_ga_verbal_item_eb4f4a3c29"
   ],
   "session_themes": [
     "Computer Organization & Architecture — Machine Instructions & Addressing",
@@ -198,10 +208,11 @@
     "Computer Organization and Architecture — Instructions and Control Unit",
     "Programming and Data Structures — Linear Data Structures",
     "Engineering Mathematics — Discrete Mathematics",
-    "Computer Organization and Architecture — Memory Organization"
+    "Computer Organization and Architecture — Memory Organization",
+    "Programming and Data Structures — Non-Linear Data Structures"
   ],
   "topic_history": {},
-  "ga_rotation_index": 1,
+  "ga_rotation_index": 2,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -281,7 +292,8 @@
       "Memory Organization"
     ],
     "Programming and Data Structures": [
-      "Linear Data Structures"
+      "Linear Data Structures",
+      "Non-Linear Data Structures"
     ]
   },
   "weak_topics": [],
@@ -419,7 +431,17 @@
     "44c6a942db35e943",
     "261476ca5a951399",
     "c75385872f33fddf",
-    "5094d22cc493932c"
+    "5094d22cc493932c",
+    "8678df1d7eecaecd",
+    "00f5fd72f160e2e3",
+    "471c788e0f14d843",
+    "6f1e3091161ee17f",
+    "18a97465d162c9d7",
+    "fe37b51a54a8c2b3",
+    "4b5a06fb071a9443",
+    "52165c99d3a2075c",
+    "c37c1e86344d5b6d",
+    "afce78dcaf233204"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -501,9 +523,14 @@
     "2bd7210c8e9fb525",
     "9f3f43db20edad28",
     "d27ac4cfe95f7ae2",
-    "52a36f420abe6417"
+    "52a36f420abe6417",
+    "da8069ea40f49f27",
+    "252e376790ca5650",
+    "510644b6e28b2465",
+    "7c237b98be0d96c1",
+    "1e00ed288d6db6f4"
   ],
-  "total_questions_sent": 136,
+  "total_questions_sent": 146,
   "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
@@ -888,12 +915,12 @@
       ],
       "highest_difficulty": "intermediate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 32
+      "next_review_day": 36
     },
     "Engineering Mathematics::Calculus::Mean value theorem": {
       "subject": "Engineering Mathematics",
@@ -1091,12 +1118,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 4,
+      "questions_attempted": 5,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 43
+      "next_review_day": 59
     },
     "Digital Logic::Boolean Algebra and Minimization::Boolean algebra": {
       "subject": "Digital Logic",
@@ -1497,12 +1524,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 32
+      "next_review_day": 36
     },
     "Programming and Data Structures::Linear Data Structures::Arrays": {
       "subject": "Programming and Data Structures",
@@ -1512,13 +1539,13 @@
         "Memory address calculation in row-major 2D array layout"
       ],
       "highest_difficulty": "foundation",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 30
+      "next_review_day": 32
     },
     "Programming and Data Structures::Linear Data Structures::Stacks": {
       "subject": "Programming and Data Structures",
@@ -1569,16 +1596,17 @@
       "topic": "Non-Linear Data Structures",
       "subtopic": "Trees",
       "concepts_covered": [
-        "Counting labeled binary trees with n distinct keys"
+        "Counting labeled binary trees with n distinct keys",
+        "Leaf count in a strict (full) k-ary tree"
       ],
-      "highest_difficulty": "intermediate",
+      "highest_difficulty": "foundation",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 32
+      "next_review_day": 36
     },
     "Programming and Data Structures::Non-Linear Data Structures::Binary Search Trees": {
       "subject": "Programming and Data Structures",
@@ -1604,12 +1632,12 @@
       ],
       "highest_difficulty": "foundation",
       "completion_status": "completed",
-      "questions_attempted": 3,
+      "questions_attempted": 4,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 36
+      "next_review_day": 43
     },
     "Programming and Data Structures::Non-Linear Data Structures::Graphs": {
       "subject": "Programming and Data Structures",
@@ -1660,16 +1688,17 @@
       "topic": "Searching, Sorting, and Hashing",
       "subtopic": "Hashing",
       "concepts_covered": [
-        "Linear probing collision resolution in hash tables"
+        "Linear probing collision resolution in hash tables",
+        "Open addressing with linear probing collision trace"
       ],
-      "highest_difficulty": "intermediate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "highest_difficulty": "foundation",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 30
+      "next_review_day": 32
     },
     "Algorithms::Asymptotic Complexity::Asymptotic worst-case time complexity": {
       "subject": "Algorithms",
@@ -2185,15 +2214,17 @@
       "subject": "Operating Systems",
       "topic": "Synchronization and Deadlocks",
       "subtopic": "Deadlocks",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Pigeonhole bound for guaranteed deadlock-free resource allocation"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "Operating Systems::Memory and Storage::Memory management": {
       "subject": "Operating Systems",
@@ -2595,16 +2626,17 @@
       "topic": "Network Layer and Routing",
       "subtopic": "IP fragmentation",
       "concepts_covered": [
-        "IPv4 packet fragmentation payload alignment and fragment offset calculation"
+        "IPv4 packet fragmentation payload alignment and fragment offset calculation",
+        "IPv4 MTU fragmentation and 8-byte scaled fragment offset"
       ],
       "highest_difficulty": "gate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 30
+      "next_review_day": 32
     },
     "Computer Networks::Network Layer and Routing::CIDR notation": {
       "subject": "Computer Networks",
@@ -2740,15 +2772,17 @@
       "subject": "General Aptitude",
       "topic": "Verbal Aptitude",
       "subtopic": "Vocabulary",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "concepts_covered": [
+        "Verbal analogy"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "General Aptitude::Verbal Aptitude::Reading comprehension": {
       "subject": "General Aptitude",
@@ -3208,16 +3242,6 @@
     "by_subject": {}
   },
   "recent_archetypes": [
-    "em_relations_count",
-    "em_matrix_eigen_poly",
-    "ga_quant_log",
-    "pds_2d_array",
-    "pds_heap",
-    "pds_c_recursion",
-    "em_euler_totient",
-    "coa_dma",
-    "ga_analytical_direction",
-    "em_planar_edges",
     "em_genfunc_coeff",
     "em_euler_totient",
     "toc_dfa_states",
@@ -3231,6 +3255,16 @@
     "os_page_replacement",
     "algo_master_theorem",
     "cn_sliding_window",
-    "ga_quant_ratios"
+    "ga_quant_ratios",
+    "pds_catalan_trees",
+    "pds_heap",
+    "pds_2d_array",
+    "pds_c_recursion",
+    "em_calculus_extrema",
+    "em_bayes_test",
+    "os_deadlock_min_res",
+    "algo_hash_probing",
+    "cn_ipv4_frag",
+    "ga_verbal_item"
   ]
 }
