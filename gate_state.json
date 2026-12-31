@@ -1,5 +1,5 @@
 {
-  "session_count": 228,
+  "session_count": 229,
   "start_date": "2026-09-22",
   "current_day": 29,
   "current_phase": 2,
@@ -127,7 +127,17 @@
     "dl_bool_001",
     "dl_num_001",
     "dl_comb_001",
-    "gen_ga_spatial_transform_3d003da8e0"
+    "gen_ga_spatial_transform_3d003da8e0",
+    "gen_coa_cache_fields_41d1b6b936",
+    "gen_coa_amat_33fae0bec7",
+    "gen_coa_cache_fields_2dbcddc008",
+    "gen_coa_expanding_opcode_e3123e18cb",
+    "gen_em_recurrence_8e148500a8",
+    "gen_pds_catalan_trees_cae181a1f9",
+    "gen_os_page_replacement_3d6b4073ba",
+    "gen_algo_master_theorem_6029e19eff",
+    "gen_cn_sliding_window_793558801d",
+    "gen_ga_quant_ratios_884fb9b12c"
   ],
   "session_themes": [
     "Computer Organization & Architecture — Machine Instructions & Addressing",
@@ -187,10 +197,11 @@
     "Engineering Mathematics — Probability and Statistics",
     "Computer Organization and Architecture — Instructions and Control Unit",
     "Programming and Data Structures — Linear Data Structures",
-    "Engineering Mathematics — Discrete Mathematics"
+    "Engineering Mathematics — Discrete Mathematics",
+    "Computer Organization and Architecture — Memory Organization"
   ],
   "topic_history": {},
-  "ga_rotation_index": 4,
+  "ga_rotation_index": 1,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -266,7 +277,8 @@
       "Sequential Circuits"
     ],
     "Computer Organization and Architecture": [
-      "Instructions and Control Unit"
+      "Instructions and Control Unit",
+      "Memory Organization"
     ],
     "Programming and Data Structures": [
       "Linear Data Structures"
@@ -397,7 +409,17 @@
     "db3d7dc9dccccd43",
     "2ba227ab0e8a9a57",
     "d63a84dc90bb11ec",
-    "804bf30ae9ea5c0a"
+    "804bf30ae9ea5c0a",
+    "29ff5c7a24e26575",
+    "aeac8db1974e3ab7",
+    "e953bc121369f967",
+    "52f8f3fb6fcef1c1",
+    "c6899c81bceec3da",
+    "7543bb9d73e5349d",
+    "44c6a942db35e943",
+    "261476ca5a951399",
+    "c75385872f33fddf",
+    "5094d22cc493932c"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -472,9 +494,16 @@
     "20d731107ec33a39",
     "2659aedcce571ba4",
     "cd2ad6d6c7ecc7dc",
-    "85c72159cb24498b"
+    "85c72159cb24498b",
+    "53e6c1fe0f064c45",
+    "839207cd7a43ad50",
+    "333179e0ddfa9303",
+    "2bd7210c8e9fb525",
+    "9f3f43db20edad28",
+    "d27ac4cfe95f7ae2",
+    "52a36f420abe6417"
   ],
-  "total_questions_sent": 126,
+  "total_questions_sent": 136,
   "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
@@ -687,13 +716,13 @@
         "Evaluating linear homogeneous recurrence relations"
       ],
       "highest_difficulty": "foundation",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 30
+      "next_review_day": 32
     },
     "Engineering Mathematics::Discrete Mathematics::Generating functions": {
       "subject": "Engineering Mathematics",
@@ -1239,13 +1268,13 @@
         "Expanding opcode encoding capacity for 2-, 1-, and 0-address instructions"
       ],
       "highest_difficulty": "gate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 30
+      "next_review_day": 32
     },
     "Computer Organization and Architecture::Instructions and Control Unit::Addressing modes": {
       "subject": "Computer Organization and Architecture",
@@ -1345,26 +1374,29 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 32
+      "next_review_day": 36
     },
     "Computer Organization and Architecture::Memory Organization::Cache memory mapping": {
       "subject": "Computer Organization and Architecture",
       "topic": "Memory Organization",
       "subtopic": "Cache memory mapping",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "concepts_covered": [
+        "Tag directory overhead calculation in set-associative cache",
+        "Address decomposition into Tag, Set Index, and Block Offset"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "completed",
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 36
     },
     "Computer Organization and Architecture::I/O and Pipelining::I/O interface": {
       "subject": "Computer Organization and Architecture",
@@ -1536,15 +1568,17 @@
       "subject": "Programming and Data Structures",
       "topic": "Non-Linear Data Structures",
       "subtopic": "Trees",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "concepts_covered": [
+        "Counting labeled binary trees with n distinct keys"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 32
     },
     "Programming and Data Structures::Non-Linear Data Structures::Binary Search Trees": {
       "subject": "Programming and Data Structures",
@@ -1642,16 +1676,17 @@
       "topic": "Asymptotic Complexity",
       "subtopic": "Asymptotic worst-case time complexity",
       "concepts_covered": [
-        "Comparing worst-case complexity of binary search on a sorted array vs linked list"
+        "Comparing worst-case complexity of binary search on a sorted array vs linked list",
+        "Extended Master Theorem solution for T(n) = 4T(n/2) + Θ(n^2 log n)"
       ],
-      "highest_difficulty": "foundation",
+      "highest_difficulty": "intermediate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 31
+      "last_practiced_day": 29,
+      "next_review_day": 36
     },
     "Algorithms::Asymptotic Complexity::Asymptotic worst-case space complexity": {
       "subject": "Algorithms",
@@ -2179,16 +2214,17 @@
       "topic": "Memory and Storage",
       "subtopic": "Virtual memory",
       "concepts_covered": [
-        "Effective Memory Access Time (EMAT) with TLB and 2-level paging"
+        "Effective Memory Access Time (EMAT) with TLB and 2-level paging",
+        "FIFO page replacement fault counting"
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 3,
+      "questions_attempted": 4,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 29,
-      "next_review_day": 36
+      "next_review_day": 43
     },
     "Operating Systems::Memory and Storage::File systems": {
       "subject": "Operating Systems",
@@ -2456,15 +2492,17 @@
       "subject": "Computer Networks",
       "topic": "Layering and Switching",
       "subtopic": "Network performance metrics",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Optimal sliding-window size for 100% link utilization"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "Computer Networks::Data Link Layer::Error detection": {
       "subject": "Computer Networks",
@@ -2758,15 +2796,17 @@
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "subtopic": "Ratios",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Ratio update after adding a single component to a mixture"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 29,
+      "next_review_day": 30
     },
     "General Aptitude::Quantitative Aptitude::Percentages": {
       "subject": "General Aptitude",
@@ -3168,16 +3208,6 @@
     "by_subject": {}
   },
   "recent_archetypes": [
-    "em_bayes_test",
-    "ga_spatial_cube",
-    "em_matrix_eigen_poly",
-    "em_genfunc_coeff",
-    "em_variance_linear",
-    "em_bayes_test",
-    "ga_quant_prob_urn",
-    "coa_expanding_opcode",
-    "coa_amat",
-    "coa_pipeline",
     "em_relations_count",
     "em_matrix_eigen_poly",
     "ga_quant_log",
@@ -3191,6 +3221,16 @@
     "em_genfunc_coeff",
     "em_euler_totient",
     "toc_dfa_states",
-    "ga_spatial_transform"
+    "ga_spatial_transform",
+    "coa_cache_fields",
+    "coa_amat",
+    "coa_cache_fields",
+    "coa_expanding_opcode",
+    "em_recurrence",
+    "pds_catalan_trees",
+    "os_page_replacement",
+    "algo_master_theorem",
+    "cn_sliding_window",
+    "ga_quant_ratios"
   ]
 }
