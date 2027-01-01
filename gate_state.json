@@ -1,5 +1,5 @@
 {
-  "session_count": 233,
+  "session_count": 234,
   "start_date": "2026-09-22",
   "current_day": 30,
   "current_phase": 2,
@@ -177,10 +177,19 @@
     "gen_cn_csmacd_0a1bb9a6b8",
     "gen_os_tlb_emat_71dcf8d48f",
     "gen_db_candidate_keys_bbcefcf784",
-    "gen_ga_quant_percent_1758f63eee"
+    "gen_ga_quant_percent_1758f63eee",
+    "gen_em_matrix_eigen_poly_533c82bc6d",
+    "gen_em_variance_linear_e080553b04",
+    "gen_em_bayes_test_2ab1f88f7f",
+    "gen_em_calculus_extrema_e5578023d8",
+    "gen_em_planar_edges_97ec5e6c38",
+    "gen_algo_mst_kruskal_40a9f37728",
+    "gen_cn_ipv4_frag_41c26ef494",
+    "gen_db_serializability_e9f8ce333d",
+    "gen_os_deadlock_min_res_a0024cb65f",
+    "gen_ga_verbal_item_87587b1be8"
   ],
   "session_themes": [
-    "Discrete Mathematics — Combinatorics",
     "Computer Organization & Architecture — Instruction Pipelining",
     "Operating Systems — Concurrency & Synchronization",
     "Programming & Data Structures — Programming in C",
@@ -239,10 +248,11 @@
     "Programming and Data Structures — Non-Linear Data Structures",
     "Engineering Mathematics — Calculus",
     "Computer Organization and Architecture — I/O and Pipelining",
-    "Algorithms — Algorithm Design Techniques"
+    "Algorithms — Algorithm Design Techniques",
+    "Engineering Mathematics — Probability and Statistics"
   ],
   "topic_history": {},
-  "ga_rotation_index": 1,
+  "ga_rotation_index": 2,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -503,7 +513,17 @@
     "6d0fcadb5ec43427",
     "bcddfed47de76fe1",
     "17021ff927f8662a",
-    "b0ebcbecf1205e8a"
+    "b0ebcbecf1205e8a",
+    "9a4acd5ea02871c0",
+    "78f5d8dcff7adde7",
+    "4cee44c41a2e6c6e",
+    "a038e57614edd093",
+    "60ca094fb03ee7c5",
+    "e51a6d218880595d",
+    "7dfc23eb72cae106",
+    "9dafb87c1f21fdfd",
+    "54786979025174ba",
+    "14caae104b3522d9"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -605,9 +625,11 @@
     "8c3e36f232dd6437",
     "c6783e9a9372d00d",
     "33ecdcbfa977e8a0",
-    "483931e37fd4c088"
+    "483931e37fd4c088",
+    "cc2366164a9906c0",
+    "5c38509a1edf2ba4"
   ],
-  "total_questions_sent": 176,
+  "total_questions_sent": 186,
   "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
@@ -761,12 +783,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 4,
+      "questions_attempted": 5,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 43
+      "last_practiced_day": 30,
+      "next_review_day": 60
     },
     "Engineering Mathematics::Discrete Mathematics::Matching": {
       "subject": "Engineering Mathematics",
@@ -903,12 +925,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 5,
+      "questions_attempted": 6,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 59
+      "last_practiced_day": 30,
+      "next_review_day": 90
     },
     "Engineering Mathematics::Linear Algebra::Eigenvectors": {
       "subject": "Engineering Mathematics",
@@ -994,12 +1016,12 @@
       ],
       "highest_difficulty": "intermediate",
       "completion_status": "completed",
-      "questions_attempted": 3,
+      "questions_attempted": 4,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 36
+      "last_practiced_day": 30,
+      "next_review_day": 44
     },
     "Engineering Mathematics::Calculus::Mean value theorem": {
       "subject": "Engineering Mathematics",
@@ -1039,12 +1061,12 @@
       ],
       "highest_difficulty": "foundation",
       "completion_status": "completed",
-      "questions_attempted": 4,
+      "questions_attempted": 5,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 43
+      "last_practiced_day": 30,
+      "next_review_day": 60
     },
     "Engineering Mathematics::Probability and Statistics::Uniform distribution": {
       "subject": "Engineering Mathematics",
@@ -1197,12 +1219,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 5,
+      "questions_attempted": 6,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 59
+      "last_practiced_day": 30,
+      "next_review_day": 90
     },
     "Digital Logic::Boolean Algebra and Minimization::Boolean algebra": {
       "subject": "Digital Logic",
@@ -1880,12 +1902,12 @@
       ],
       "highest_difficulty": "intermediate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 32
+      "last_practiced_day": 30,
+      "next_review_day": 37
     },
     "Algorithms::Graph Algorithms::Shortest paths": {
       "subject": "Algorithms",
@@ -2311,12 +2333,12 @@
       ],
       "highest_difficulty": "foundation",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 32
+      "last_practiced_day": 30,
+      "next_review_day": 37
     },
     "Operating Systems::Memory and Storage::Memory management": {
       "subject": "Operating Systems",
@@ -2547,16 +2569,17 @@
       "topic": "Transactions",
       "subtopic": "Concurrency control",
       "concepts_covered": [
-        "Properties of Basic 2PL vs Strict 2PL vs Timestamp Ordering"
+        "Properties of Basic 2PL vs Strict 2PL vs Timestamp Ordering",
+        "Conflict serializability via precedence graph cycle detection"
       ],
       "highest_difficulty": "gate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 30
+      "last_practiced_day": 30,
+      "next_review_day": 33
     },
     "Computer Networks::Layering and Switching::Principles of layering": {
       "subject": "Computer Networks",
@@ -2728,12 +2751,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 32
+      "last_practiced_day": 30,
+      "next_review_day": 37
     },
     "Computer Networks::Network Layer and Routing::CIDR notation": {
       "subject": "Computer Networks",
@@ -2858,16 +2881,17 @@
       "topic": "Verbal Aptitude",
       "subtopic": "English grammar",
       "concepts_covered": [
-        "Subject-verb agreement with 'neither...nor'"
+        "Subject-verb agreement with 'neither...nor'",
+        "Subject-verb agreement with 'one of the + plural noun + who'"
       ],
       "highest_difficulty": "intermediate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 31
+      "last_practiced_day": 30,
+      "next_review_day": 37
     },
     "General Aptitude::Verbal Aptitude::Vocabulary": {
       "subject": "General Aptitude",
@@ -3345,16 +3369,6 @@
     "by_subject": {}
   },
   "recent_archetypes": [
-    "os_disk_scheduling",
-    "algo_mst_kruskal",
-    "cn_subnet_cidr",
-    "ga_analytical_direction",
-    "coa_pipeline",
-    "coa_dma",
-    "coa_expanding_opcode",
-    "coa_amat",
-    "pds_2d_array",
-    "em_recurrence",
     "os_cpu_rr",
     "algo_mcm_dp",
     "cn_tcp_cwnd",
@@ -3368,6 +3382,16 @@
     "cn_csmacd",
     "os_tlb_emat",
     "db_candidate_keys",
-    "ga_quant_percent"
+    "ga_quant_percent",
+    "em_matrix_eigen_poly",
+    "em_variance_linear",
+    "em_bayes_test",
+    "em_calculus_extrema",
+    "em_planar_edges",
+    "algo_mst_kruskal",
+    "cn_ipv4_frag",
+    "db_serializability",
+    "os_deadlock_min_res",
+    "ga_verbal_item"
   ]
 }
