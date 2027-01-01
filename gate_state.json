@@ -1,5 +1,5 @@
 {
-  "session_count": 232,
+  "session_count": 233,
   "start_date": "2026-09-22",
   "current_day": 30,
   "current_phase": 2,
@@ -167,10 +167,19 @@
     "gen_os_cpu_rr_9558e11f6b",
     "gen_algo_mcm_dp_38501ad65e",
     "gen_cn_tcp_cwnd_7978c85eb8",
-    "gen_ga_spatial_transform_213ccd4e5e"
+    "gen_ga_spatial_transform_213ccd4e5e",
+    "gen_algo_master_theorem_1397a6ea87",
+    "gen_algo_mcm_dp_969696088d",
+    "gen_algo_hash_probing_cc314f50ab",
+    "gen_toc_decidability_msq_68ceac83dc",
+    "gen_dl_ripple_counter_6151f0c92d",
+    "gen_toc_dfa_states_ef47d6ae99",
+    "gen_cn_csmacd_0a1bb9a6b8",
+    "gen_os_tlb_emat_71dcf8d48f",
+    "gen_db_candidate_keys_bbcefcf784",
+    "gen_ga_quant_percent_1758f63eee"
   ],
   "session_themes": [
-    "Operating Systems — CPU Scheduling",
     "Discrete Mathematics — Combinatorics",
     "Computer Organization & Architecture — Instruction Pipelining",
     "Operating Systems — Concurrency & Synchronization",
@@ -229,10 +238,11 @@
     "Computer Organization and Architecture — Memory Organization",
     "Programming and Data Structures — Non-Linear Data Structures",
     "Engineering Mathematics — Calculus",
-    "Computer Organization and Architecture — I/O and Pipelining"
+    "Computer Organization and Architecture — I/O and Pipelining",
+    "Algorithms — Algorithm Design Techniques"
   ],
   "topic_history": {},
-  "ga_rotation_index": 4,
+  "ga_rotation_index": 1,
   "concept_tracker": {},
   "syllabus_progress": {
     "Computer Organization & Architecture": [
@@ -270,7 +280,8 @@
       "Divide-and-Conquer & Greedy",
       "Asymptotic Analysis & Recurrences",
       "Dynamic Programming",
-      "Graph Algorithms"
+      "Graph Algorithms",
+      "Algorithm Design Techniques"
     ],
     "Operating Systems": [
       "Processes & Threads",
@@ -482,7 +493,17 @@
     "5fc27c4ac622f81d",
     "a1512c33d6395d27",
     "cb3ac94e66a78541",
-    "d8af3ec3ee6f70e0"
+    "d8af3ec3ee6f70e0",
+    "9c4c48046e423bdc",
+    "31ed69fa7c4f212c",
+    "019cc759002e7d9e",
+    "11a3489bdc65ba56",
+    "9892bdd82e65a57b",
+    "10a6476e1d221f04",
+    "6d0fcadb5ec43427",
+    "bcddfed47de76fe1",
+    "17021ff927f8662a",
+    "b0ebcbecf1205e8a"
   ],
   "sent_semantic_fps": [
     "39798ae6ebefbc57",
@@ -577,9 +598,16 @@
     "6b8f44db47b6d33c",
     "9b90c4a8d821bd25",
     "65a11ef9d1e0d158",
-    "e93a3551745a608d"
+    "e93a3551745a608d",
+    "feab2e0b26e504d2",
+    "7e1cf4c7a259ee38",
+    "0e524529c35d879a",
+    "8c3e36f232dd6437",
+    "c6783e9a9372d00d",
+    "33ecdcbfa977e8a0",
+    "483931e37fd4c088"
   ],
-  "total_questions_sent": 166,
+  "total_questions_sent": 176,
   "pyqs_sent": 5,
   "syllabus_db": {
     "Engineering Mathematics::Discrete Mathematics::Propositional logic": {
@@ -1269,16 +1297,17 @@
       "topic": "Digital Circuits",
       "subtopic": "Sequential circuit design",
       "concepts_covered": [
-        "Ripple counter propagation delay and maximum clock frequency"
+        "Ripple counter propagation delay and maximum clock frequency",
+        "Maximum operating clock frequency of an n-bit asynchronous ripple counter"
       ],
-      "highest_difficulty": "gate",
-      "completion_status": "in_progress",
-      "questions_attempted": 1,
+      "highest_difficulty": "intermediate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 30
+      "last_practiced_day": 30,
+      "next_review_day": 33
     },
     "Digital Logic::Number Representation and Arithmetic::Number representation": {
       "subject": "Digital Logic",
@@ -1745,12 +1774,12 @@
       ],
       "highest_difficulty": "foundation",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 32
+      "last_practiced_day": 30,
+      "next_review_day": 37
     },
     "Algorithms::Asymptotic Complexity::Asymptotic worst-case time complexity": {
       "subject": "Algorithms",
@@ -1758,16 +1787,17 @@
       "subtopic": "Asymptotic worst-case time complexity",
       "concepts_covered": [
         "Comparing worst-case complexity of binary search on a sorted array vs linked list",
-        "Extended Master Theorem solution for T(n) = 4T(n/2) + Θ(n^2 log n)"
+        "Extended Master Theorem solution for T(n) = 4T(n/2) + Θ(n^2 log n)",
+        "Extended Master Theorem solution for T(n) = 3T(n/2) + Θ(n^2)"
       ],
       "highest_difficulty": "intermediate",
       "completion_status": "completed",
-      "questions_attempted": 3,
+      "questions_attempted": 4,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 36
+      "last_practiced_day": 30,
+      "next_review_day": 44
     },
     "Algorithms::Asymptotic Complexity::Asymptotic worst-case space complexity": {
       "subject": "Algorithms",
@@ -1806,12 +1836,12 @@
       ],
       "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
       "last_practiced_day": 30,
-      "next_review_day": 33
+      "next_review_day": 37
     },
     "Algorithms::Algorithm Design Techniques::Divide and conquer": {
       "subject": "Algorithms",
@@ -1911,12 +1941,12 @@
       ],
       "highest_difficulty": "foundation",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 29,
-      "next_review_day": 32
+      "last_practiced_day": 30,
+      "next_review_day": 37
     },
     "Theory of Computation::Regular Languages::Pumping lemma": {
       "subject": "Theory of Computation",
@@ -1996,15 +2026,17 @@
       "subject": "Theory of Computation",
       "topic": "Computability and Undecidability",
       "subtopic": "Undecidability",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 1,
+      "concepts_covered": [
+        "Decidability and closure properties across the Chomsky hierarchy"
+      ],
+      "highest_difficulty": "gate",
+      "completion_status": "completed",
+      "questions_attempted": 2,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 30,
+      "next_review_day": 33
     },
     "Compiler Design::Front-End Analysis::Lexical analysis": {
       "subject": "Compiler Design",
@@ -2290,15 +2322,17 @@
       "subject": "Operating Systems",
       "topic": "Memory and Storage",
       "subtopic": "Memory management",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "Effective Memory Access Time (EMAT) for 3-level paging with TLB"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 30,
+      "next_review_day": 31
     },
     "Operating Systems::Memory and Storage::Virtual memory": {
       "subject": "Operating Systems",
@@ -2426,16 +2460,17 @@
       "topic": "Database Design",
       "subtopic": "Normal forms",
       "concepts_covered": [
-        "Determining the highest normal form of a relation with 2 attributes"
+        "Determining the highest normal form of a relation with 2 attributes",
+        "Finding all candidate keys via attribute closure"
       ],
-      "highest_difficulty": "foundation",
+      "highest_difficulty": "gate",
       "completion_status": "completed",
-      "questions_attempted": 2,
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
       "revision_status": "scheduled",
-      "last_practiced_day": 28,
-      "next_review_day": 31
+      "last_practiced_day": 30,
+      "next_review_day": 37
     },
     "Databases::Storage and Indexing::File organization": {
       "subject": "Databases",
@@ -2627,15 +2662,17 @@
       "subject": "Computer Networks",
       "topic": "Data Link Layer",
       "subtopic": "Ethernet",
-      "concepts_covered": [],
-      "highest_difficulty": "foundation",
-      "completion_status": "not_started",
-      "questions_attempted": 0,
+      "concepts_covered": [
+        "CSMA/CD collision detection condition T_t >= 2 * T_p"
+      ],
+      "highest_difficulty": "intermediate",
+      "completion_status": "in_progress",
+      "questions_attempted": 1,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "none",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 30,
+      "next_review_day": 31
     },
     "Computer Networks::Network Layer and Routing::Distance vector routing": {
       "subject": "Computer Networks",
@@ -2910,15 +2947,17 @@
       "subject": "General Aptitude",
       "topic": "Quantitative Aptitude",
       "subtopic": "Percentages",
-      "concepts_covered": [],
+      "concepts_covered": [
+        "Net successive percentage change calculation"
+      ],
       "highest_difficulty": "foundation",
-      "completion_status": "In Progress",
-      "questions_attempted": 2,
+      "completion_status": "completed",
+      "questions_attempted": 3,
       "correct": 0,
       "accuracy": null,
-      "revision_status": "Scheduled",
-      "last_practiced_day": null,
-      "next_review_day": null
+      "revision_status": "scheduled",
+      "last_practiced_day": 30,
+      "next_review_day": 37
     },
     "General Aptitude::Quantitative Aptitude::Powers": {
       "subject": "General Aptitude",
@@ -3306,16 +3345,6 @@
     "by_subject": {}
   },
   "recent_archetypes": [
-    "os_deadlock_min_res",
-    "algo_hash_probing",
-    "cn_ipv4_frag",
-    "ga_verbal_item",
-    "em_planar_edges",
-    "em_matrix_eigen_poly",
-    "em_variance_linear",
-    "em_relations_count",
-    "em_euler_totient",
-    "pds_2d_array",
     "os_disk_scheduling",
     "algo_mst_kruskal",
     "cn_subnet_cidr",
@@ -3329,6 +3358,16 @@
     "os_cpu_rr",
     "algo_mcm_dp",
     "cn_tcp_cwnd",
-    "ga_spatial_transform"
+    "ga_spatial_transform",
+    "algo_master_theorem",
+    "algo_mcm_dp",
+    "algo_hash_probing",
+    "toc_decidability_msq",
+    "dl_ripple_counter",
+    "toc_dfa_states",
+    "cn_csmacd",
+    "os_tlb_emat",
+    "db_candidate_keys",
+    "ga_quant_percent"
   ]
 }
